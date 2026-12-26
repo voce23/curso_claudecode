@@ -21,6 +21,10 @@ Curso **aparte** del de «Claude de cero a profesional» (`~/Documentos/PROYECTO
 - **Graphify:** (regla de oro del creador) al empezar cada video, `graphify query`; al entregarlo, `graphify update .` y `graphify save-result` (en CODE ART y en la carpeta del proyecto de la plataforma una vez exista). Se enseña en el video 21.
 - **Antes de empujar nada a GitHub:** el creador confirma cuenta, repos privados y su nombre/correo para los commits; nunca claves, `.env`, PEGA-AQUI-* ni libros en un repo.
 
+## GitHub (26-dic-2026): configurado y subido
+- Cuenta `voce23`. Llave SSH propia: `~/.ssh/id_ed25519_voce23` con alias `github-voce23` en `~/.ssh/config` (la llave vieja `id_ed25519_github` es solo del repo aulacursos-codigo). Remotos: `git@github-voce23:voce23/curso_claudecode.git` (material del curso; **aparece público**: el creador decide si lo pone privado) y `git@github-voce23:voce23/code_art.git` (CODE ART; privado; commit 8ad633a, ~295 MB comprimidos). Identidad de commits (solo en esos repos): `voce23` / `voce23@users.noreply.github.com`.
+- Para subir: `git add -A && git commit -m "…" && git push` desde cada carpeta. CODE ART excluye `LIBROS-CLAUDE/`, `salida/`, videos, claves y copias fechadas del grafo. Los videos (salida ~17 GB, proyectos ~20 GB) NO caben en GitHub: necesitan copia en disco externo.
+
 ## Hecho
 - Carpeta, lista de 75 videos (`datos/lista-de-videos.md`), sitio local y icono. Ningún video todavía.
 
