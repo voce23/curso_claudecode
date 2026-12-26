@@ -12,8 +12,8 @@ f("Te acuerdas de la despensa del video nueve, donde se guardan los ingredientes
 f("PostgreSQL es el encargado de esa despensa: guarda la información, y la entrega cuando se la piden.","encargado",golpe="dato")
 f("Es un programa que tiene que estar encendido, como una tienda que tiene que estar abierta.","abierta",golpe="opinion")
 f("Dentro de PostgreSQL crearemos nuestro propio estante: una base de datos llamada cursosia.","estante",golpe="dato")
-f("Piénsalo así: PostgreSQL es el edificio, tu base de datos es un departamento, y tu usuario tiene la llave de ese departamento.","edificio",golpe="opinion")
 f("Y una llave para abrirlo: un usuario, con su contraseña.","llave",golpe="opinion")
+f("Piénsalo así: PostgreSQL es el edificio, tu base de datos es un departamento, y tu usuario tiene la llave de ese departamento.","edificio",golpe="opinion")
 f("Esa contraseña es un secreto, así que no se escribe en cualquier archivo. Ya verás dónde va.","secreto",golpe="dato")
 # 3
 f("Necesitas cuatro cosas.","cuatro",capitulo="Lo que necesitas")

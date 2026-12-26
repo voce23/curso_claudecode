@@ -22,9 +22,9 @@ Es un programa que tiene que estar encendido, como una tienda que tiene que esta
 
 Dentro de PostgreSQL crearemos nuestro propio estante: una base de datos llamada cursosia.
 
-Piénsalo así: PostgreSQL es el edificio, tu base de datos es un departamento, y tu usuario tiene la llave de ese departamento.
-
 Y una llave para abrirlo: un usuario, con su contraseña.
+
+Piénsalo así: PostgreSQL es el edificio, tu base de datos es un departamento, y tu usuario tiene la llave de ese departamento.
 
 Esa contraseña es un secreto, así que no se escribe en cualquier archivo. Ya verás dónde va.
 
