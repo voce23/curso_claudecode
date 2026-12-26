@@ -37,7 +37,8 @@ Curso **aparte** del de «Claude de cero a profesional» (`~/Documentos/PROYECTO
 - Para subir: `git add -A && git commit -m "…" && git push` desde cada carpeta. CODE ART excluye `LIBROS-CLAUDE/`, `salida/`, videos, claves y copias fechadas del grafo. Los videos (salida ~17 GB, proyectos ~20 GB) NO caben en GitHub: necesitan copia en disco externo.
 
 ## Hecho
-- Carpeta, lista de 76 videos (`datos/lista-de-videos.md`), sitio local y icono. Ningún video todavía.
+- Carpeta, lista de 76 videos (`datos/lista-de-videos.md`), sitio local y icono.
+- **Video 1 «Qué es Claude Code (y qué no es)»: HECHO el 26-dic** (4:38, final 60 fps, guía `guias/01.md` con PDF/EPUB; proyecto `CODE ART/proyectos/2026-12-26-curso-code-01-…`). En el sitio: /video/01/. Falta su revisión por el creador (oír «Yango»). **Siguiente: video 2 «Planes, costos y límites».**
 
 ## Siguiente
 - **Video 1** «Qué es Claude Code (y qué no es)»: consultar libros + docs, escribir `idea.md` y guion, presentarlo al creador para su visto bueno.
