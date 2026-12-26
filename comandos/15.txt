@@ -68,7 +68,7 @@ claude --permission-mode manual
 ==================================================
 LA TRAMPA: NO ES UNA ORDEN
 ==================================================
-# En mi prueba, la regla "termina cada respuesta con la palabra Listo" NO se cumplio (2 de 2).
+# En mi prueba, la regla "termina cada respuesta con la palabra Listo" NO se cumplio (2 de 2); al repetirla con otra pregunta SI se cumplio: es intermitente, no se puede confiar en que siempre ocurra.
 # CLAUDE.md es contexto que Claude lee, no una ley. Por eso: pocas reglas, claras y concretas; menos de 200 lineas.
 # La prueba de cada linea: "si la borro, Claude se equivocaria?" Si no, borrala.
 # Lo que debe cumplirse SIEMPRE se hace con un hook (se vera mas adelante en el curso).
