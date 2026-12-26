@@ -14,11 +14,11 @@ f("Claude Code es un ayudante. Le dices en español lo que quieres, y él trabaj
 f("La terminal es como mandarle mensajes de texto a tu computadora: tú escribes una orden, y ella responde.","mensajes")
 f("Visual Studio Code es tu escritorio de trabajo: ahí abres tus carpetas y tus archivos.","escritorio")
 f("Git es como una máquina del tiempo: guarda versiones de tu proyecto, para que puedas volver atrás si algo sale mal.","máquina",golpe="opinion")
-f("Y Debian es el sistema de tu computadora, como Windows, pero libre y gratuito.","Debian")
+f("Y Debian es el sistema operativo de tu computadora: el programa principal que hace funcionar todo lo demás. Es como Windows, pero libre y gratuito.","operativo",golpe="dato")
 f("Hoy dejamos listos tres programas: Git, Visual Studio Code y Claude Code. La terminal ya viene con tu Debian.","terminal")
 # 3 Lo que necesitas
 f("Necesitas solo cuatro cosas.","cuatro",capitulo="Lo que necesitas")
-f("Uno: una computadora con Debian o con Ubuntu. Si no sabes cuál tienes, abre Configuración y busca la opción Acerca de.","Acerca",golpe="dato")
+f("Uno: una computadora con el sistema operativo Debian, o con Ubuntu. Si no sabes cuál tienes, abre Configuración y busca la opción Acerca de.","Acerca",golpe="dato")
 f("Debian diez o más nuevo sirve. Yo uso Debian trece.","trece")
 f("Dos: conexión a internet, porque Claude Code necesita internet para funcionar.","internet")
 f("Tres: cuatro gigas de memoria como mínimo. En la misma pantalla de Acerca de aparece cuánta tienes.","memoria")

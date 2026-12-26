@@ -11,8 +11,8 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 |---|---|---|---|
 | 1 | Qué es Claude Code (y qué no es) | Decidir qué quieres construir | L1 c1, Docs |
 | 2 | Planes, costos y límites: lo que casi nadie cuenta | Revisar tu plan y tus límites | L3 c1, Docs |
-| 3 | Instalar todo en Debian: Node, Git, VS Code y Claude Code | Dejar todo listo y comprobarlo | L1 c1, Docs |
-| 4 | VS Code y su terminal sin miedo: abrir una carpeta, la terminal integrada y 6 comandos | Abrir una carpeta y moverte con la terminal | L1 c1, Docs |
+| 3 | Instalar Claude Code en Debian desde cero: la terminal, Git y VS Code | Instalar y comprobar los tres programas | L1 c1, Docs |
+| 4 | VS Code y la terminal a fondo: abrir una carpeta, la terminal integrada y los comandos básicos (cd, ls, mkdir, pwd) | Abrir una carpeta y moverte con la terminal | L1 c1, Docs |
 | 5 | Tu primera sesión: hablar con Claude en una carpeta | Una sesión de 10 minutos | L1 c1, L2 c3 |
 | 6 | Claude Code dentro de VS Code: la extensión y la terminal integrada | Probar las dos formas y elegir cuál prefieres | L2 c3, Docs |
 | 7 | Seguridad desde el día uno: permisos, secretos y lo que nunca debes darle | Tu lista de seguridad | L1 c10, Docs |

@@ -68,3 +68,5 @@ Canal nuevo **«Proyectos con Claude Code»** (@ProyectosConClaudeCode), eslogan
 
 ## Cambio de rumbo del video 3 (26-dic-2026)
 El creador: el video 3 es «muy complicado»; los videos deben ser **entendibles por un principiante absoluto** (eso es lo importante; **el tiempo es lo de menos, hasta 30 minutos**). Se rehace el video 3 (v2): sin Node, un solo camino, analogías, comandos de práctica, cada paso con «qué debes ver». Además, **cada video lleva un archivo `comandos/NN.txt` descargable** (botón «Comandos (TXT)» junto al PDF y el EPUB; ya hechos 01, 02 y 03). Los siguientes videos se escriben así desde el guion: un principiante que nunca vio una terminal debe poder seguirlos.
+
+- **Video 3 v2 (principiante absoluto): HECHO el 26-dic** (12:58, final 60 fps; guía y TXT; /video/03/). Reemplazó a la v1 (9:03, descartada). Windows y Mac: rótulo en pantalla + comandos en el TXT/guía. **Siguiente: video 4 «VS Code y la terminal a fondo».** Falta: miniaturas/textos de YouTube y Facebook del 3 y su revisión.

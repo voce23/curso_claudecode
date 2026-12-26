@@ -70,6 +70,32 @@ claude
 /exit
 
 ==================================================
+SI USAS WINDOWS O MAC (Claude Code se instala parecido)
+==================================================
+# El resto del curso se muestra en Debian (Linux), pero Claude Code funciona tambien en Windows y Mac.
+# Requisitos oficiales: Windows 10 (version 1809) o mas nuevo; macOS 13 o mas nuevo.
+#
+# --- MAC o LINUX (el mismo comando del Paso 3) ---
+# Abrir la terminal en Mac: Cmd + Espacio, escribe Terminal y Enter.
+curl -fsSL https://claude.ai/install.sh | bash
+# Otra forma en Mac (si usas Homebrew):
+brew install --cask claude-code
+#
+# --- WINDOWS: PowerShell (el prompt empieza con PS C:\) ---
+# Abrir PowerShell: Win + X y elige "Windows PowerShell" (o "Terminal"). NO hace falta ser administrador.
+irm https://claude.ai/install.ps1 | iex
+# --- WINDOWS: CMD (el prompt NO empieza con PS) ---
+curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del install.cmd
+# --- WINDOWS: otra forma, con WinGet ---
+winget install Anthropic.ClaudeCode
+#
+# Despues, en cualquiera de ellos: cierra la terminal, abre una NUEVA y comprueba:
+claude --version
+# Git for Windows es opcional (Claude Code funciona sin el).
+# Si usas WSL (Linux dentro de Windows): abre WSL y usa el comando de Linux de arriba.
+# Fuente oficial: https://code.claude.com/docs/en/setup
+
+==================================================
 REVISION DE LA INSTALACION
 ==================================================
 # Solo revisa, no cambia nada:
