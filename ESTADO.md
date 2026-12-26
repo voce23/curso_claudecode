@@ -65,3 +65,6 @@ Canal nuevo **«Proyectos con Claude Code»** (@ProyectosConClaudeCode), eslogan
 **Cada video del curso dura 8 minutos o más** (8 a 10, sin relleno): el creador lo había dicho (razón: **monetizar**; los anuncios en medio del video solo entran en videos de 8 minutos o más) y los videos 1 (4:37) y 2 (4:13) salieron cortos. Desde el video 3 se cumple. Decisión (26-dic): los videos 1 y 2 se quedan como están; desde el 3 todos duran 8 minutos o más.
 
 - **Video 3 «Instalar todo en Debian»: HECHO el 26-dic** (9:03, final 60 fps, guía `guias/03.md`; /video/03/). Primer video de 8+ min. **Siguiente: video 4 «VS Code y su terminal, sin miedo».** Falta: miniaturas/textos de YouTube y Facebook del 3 (no hechos) y su revisión.
+
+## Cambio de rumbo del video 3 (26-dic-2026)
+El creador: el video 3 es «muy complicado»; los videos deben ser **entendibles por un principiante absoluto** (eso es lo importante; **el tiempo es lo de menos, hasta 30 minutos**). Se rehace el video 3 (v2): sin Node, un solo camino, analogías, comandos de práctica, cada paso con «qué debes ver». Además, **cada video lleva un archivo `comandos/NN.txt` descargable** (botón «Comandos (TXT)» junto al PDF y el EPUB; ya hechos 01, 02 y 03). Los siguientes videos se escriben así desde el guion: un principiante que nunca vio una terminal debe poder seguirlos.

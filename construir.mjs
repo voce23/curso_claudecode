@@ -96,6 +96,7 @@ footer{margin:64px 0 32px;color:var(--suave);font-size:14px}
 .descarga{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
 .boton{display:inline-flex;gap:10px;align-items:center;padding:14px 22px;border-radius:14px;background:var(--acento);color:#fff;font-weight:800;text-decoration:none;font-size:17px}
 .boton.otro{background:var(--azul)}
+.boton.txt{background:var(--verde,#24c06b)}
 .boton.apagado{background:var(--linea);color:var(--suave);pointer-events:none}
 .guia strong{font-weight:800}.guia h1,.guia h2{font-weight:800}.guia h1{font-size:clamp(30px,5vw,44px);line-height:1.1;margin:.2em 0}
 .guia h2{font-size:26px;margin:1.8em 0 .4em}
@@ -156,8 +157,10 @@ function paginaVideo(v, mods) {
   const reproductor = e.video
     ? `<div class="video"><video controls preload="metadata" poster="../../videos/${n}.jpg" src="../../videos/${n}.mp4"></video></div>`
     : `<div class="video"><div class="pronto"><div><strong>El video de esta clase llegará pronto.</strong><br>Mientras tanto, puedes leer la guía.</div></div></div>`;
+  const tieneTxt = fs.existsSync(path.join(AQUI, 'comandos', `${n}.txt`));
+  const botonTxt = tieneTxt ? `<a class="boton txt" href="../../descargas/comandos-${n}.txt" download>⬇ Comandos (TXT)</a>` : '';
   const botones = e.guia
-    ? `<div class="descarga"><a class="boton" href="../../descargas/guia-${n}.pdf" download>⬇ Guía en PDF</a><a class="boton otro" href="../../descargas/guia-${n}.epub" download>⬇ Guía en EPUB</a></div>`
+    ? `<div class="descarga"><a class="boton" href="../../descargas/guia-${n}.pdf" download>⬇ Guía en PDF</a><a class="boton otro" href="../../descargas/guia-${n}.epub" download>⬇ Guía en EPUB</a>${botonTxt}</div>`
     : `<div class="descarga"><span class="boton apagado">Guía en PDF</span><span class="boton apagado">Guía en EPUB</span></div>`;
   return pagina({
     titulo: `${v.n}. ${v.titulo.replace(/\s*\(.*$/, '')} | ${CURSO}`, raiz: '../..', descripcion: v.practica,
@@ -220,6 +223,7 @@ for (const m of mods) for (const v of m.videos) {
   fs.writeFileSync(path.join(dir, 'index.html'), paginaVideo(v, mods));
   const e = estado(v);
   if (e.guia) { construirPdf(v); construirEpub(v); hechos++; }
+  { const t = path.join(AQUI, 'comandos', `${nn(v.n)}.txt`); if (fs.existsSync(t)) fs.copyFileSync(t, path.join(SITIO, 'descargas', `comandos-${nn(v.n)}.txt`)); }
   const mp4 = path.join(AQUI, 'media', `${nn(v.n)}.mp4`);
   if (e.video) { fs.copyFileSync(mp4, path.join(SITIO, 'videos', `${nn(v.n)}.mp4`)); execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-ss', '1.2', '-i', mp4, '-frames:v', '1', '-vf', 'scale=1280:-1', '-q:v', '3', path.join(SITIO, 'videos', `${nn(v.n)}.jpg`)]); }
 }
