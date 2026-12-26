@@ -34,3 +34,11 @@ El creador, tras ver el video 3 (v2): «excelente, me gusta, está muy bien expl
 
 ## Plantilla de capítulos (ejemplo del video 3)
 Para quién es este video → Qué vamos a instalar → Lo que necesitas → La terminal, sin miedo → El permiso de administrador → Paso 1 → Paso 2 → Paso 3 → Si no lo encuentra → El primer arranque → Revisión → La trampa / lo especial del video → Si algo sale mal → Tu práctica.
+
+## Parte 2 (proyecto con Django 6): TRES entregables por video (regla del creador, 26-dic-2026)
+Cada video de la Parte 2 que construya algo deja **tres cosas hechas**, y no se le entrega nada sin las tres:
+1. **El código del LMS** de ese paso, real, en `~/Documentos/PROYECTOS/plataforma-cursos-django/lms/` (un commit y una **etiqueta `video-NN`** por video; la rama principal siempre pasa sus pruebas).
+2. **La prueba de que funciona**, ejecutada de verdad **antes de entregar**: `manage.py check`, migraciones limpias en una base nueva, `pytest` en verde, y una prueba de uso real (servidor encendido y los pasos de la práctica del video, con `curl`/Playwright; capturas de la app real). El resultado queda en `pruebas.md` del proyecto del video. Si algo falla, se arregla antes de grabar.
+3. **El video** (guion, voz, escenas, guía, TXT), hecho **sobre el código ya probado**: las salidas, las capturas y los `diff` que se muestran son los reales. El guion usa lo que de verdad pasó.
+Orden: libros y docs → código → pruebas → guion (con lo real) → el creador aprueba el guion y mira la app → voz, escenas, render → guía y sitio. Se le entrega: el video, el enlace a la etiqueta del código con cómo ejecutarlo, y el informe de pruebas.
+Videos puramente conceptuales (como el 9) no llevan código del LMS; llevan, si hace falta, una práctica pequeña probada.
