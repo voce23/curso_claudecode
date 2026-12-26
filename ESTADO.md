@@ -82,3 +82,5 @@ El creador aprobó el video 3 v2 y dijo: «este método vamos a usar en los sigu
 
 ## REGLA DE ORO del curso (26-dic-2026)
 «El uso de los libros y la página oficial de Claude Code es nuestra regla de oro.» Cada video: consultar toda la biblioteca (L1-L6 y los que lleguen, según el caso) y la documentación oficial (code.claude.com y lo oficial de cada herramienta); ideas y datos de ahí, video de creación propia; `idea.md` con su tabla «Fuentes»; comandos probados de verdad. Está en `AGENTS.md` de CODE ART y en `METODO-PRINCIPIANTE.md`.
+
+- **Video 4 «VS Code y la terminal a fondo»: guion hecho (26-dic), falta su aprobación.** Para leer: `guiones-para-leer/video-04-guion.md`. Idea con fuentes (L1, L2, L5, L6 + docs de Claude Code y VS Code) y `comandos/04.txt` listos.
