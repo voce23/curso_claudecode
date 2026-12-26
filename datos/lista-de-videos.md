@@ -1,6 +1,6 @@
 # Curso «Claude Code de cero a profesional» (YouTube y Facebook; proyecto aparte)
 
-Videos de 5 a 9 minutos, para principiantes totales en Claude Code. Cada video termina con una práctica y todo el curso construye **un solo proyecto real**: una plataforma de cursos en línea con **Django 6** y PostgreSQL (cursos gratis y de pago; cada lección con su video, su contenido escrito y su PDF y EPUB para descargar).
+Videos de 8 a 10 minutos (mínimo 8, con contenido real y sin relleno; decisión del creador), para principiantes totales en Claude Code. Cada video termina con una práctica y todo el curso construye **un solo proyecto real**: una plataforma de cursos en línea con **Django 6** y PostgreSQL (cursos gratis y de pago; cada lección con su video, su contenido escrito y su PDF y EPUB para descargar).
 Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 = Learn Claude AI by Building 9 Projects, L4 = Learn React with TypeScript (apoyo: JavaScript y frontend opcional), L5 = Django 6 By Example (libro principal del proyecto), Docs = documentación oficial de Claude Code (code.claude.com), y los libros nuevos que el creador vaya sumando.
 **REGLA DE ORO: para cada video se consultan los 3 libros y la documentación oficial; de todo eso salen ideas, y el video es creación propia** (nada copiado de los libros).
 
