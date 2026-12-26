@@ -20,10 +20,12 @@ const existe = p => fs.existsSync(p);
 
 // ---------- la lista ----------
 function leerLista() {
-  const mods = []; let mod = null;
+  const mods = []; let mod = null; let parte = null;
   for (const l of fs.readFileSync(LISTA, 'utf8').split('\n')) {
+    const pa = l.match(/^## (Parte \d+): ([^|]+)\|(.*)$/);
+    if (pa) { parte = { id: pa[1], titulo: pa[2].trim(), nota: pa[3].trim() }; continue; }
     const m = l.match(/^## (Módulo \d+): (.+)$/);
-    if (m) { mod = { id: m[1], titulo: m[2].replace(/\s*\(.*$/, '').replace(/,.*$/, '').trim(), videos: [] }; mods.push(mod); continue; }
+    if (m) { mod = { id: m[1], titulo: m[2].replace(/\s*\(.*$/, '').replace(/,.*$/, '').trim(), parte, videos: [] }; mods.push(mod); continue; }
     const r = l.match(/^\| (\d+) \| (.+?) \| (.+?) \|/);
     if (r && mod) mod.videos.push({ n: +r[1], titulo: r[2].trim(), practica: r[3].trim() });
   }
@@ -76,6 +78,7 @@ header.sup span.local{font-size:13px;background:var(--tinta);color:var(--fondo);
 .paso b{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--acento);color:#fff;margin-bottom:8px}
 .paso p{margin:0;font-size:16px;color:var(--suave)}
 .modulo{margin:40px 0 12px;font-size:24px;font-weight:800}
+.parte{margin:56px 0 8px;padding:20px 24px;border-radius:20px;background:var(--tinta);color:var(--fondo)}.parte h2{margin:0;font-size:28px;font-weight:800;color:#ffc928}.parte p{margin:6px 0 0;color:var(--fondo);opacity:.85}
 .lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .tarj{display:flex;gap:14px;align-items:flex-start;background:var(--tarjeta);border:1px solid var(--linea);border-radius:16px;padding:14px 16px;text-decoration:none;color:inherit}
 .tarj.vivo:hover{border-color:var(--acento);transform:translateY(-2px)}
@@ -127,12 +130,12 @@ function estado(v) {
 function portada(mods) {
   const disponibles = mods.flatMap(m => m.videos).filter(v => estado(v).vivo).length;
   const total = mods.reduce((a, m) => a + m.videos.length, 0);
-  const secciones = mods.map(m => `<h2 class="modulo">${esc(m.id)}: ${esc(m.titulo)}</h2><div class="lista">${m.videos.map(v => {
+  let _p = null; const secciones = mods.map(m => { const cab = m.parte && m.parte !== _p ? (_p = m.parte, `<section class="parte"><h2>${esc(m.parte.id)}: ${esc(m.parte.titulo)}</h2><p>${esc(m.parte.nota)}</p></section>`) : ''; return cab + `<h2 class="modulo">${esc(m.id)}: ${esc(m.titulo)}</h2><div class="lista">${m.videos.map(v => {
     const e = estado(v);
     const chip = e.video ? '<span class="chip ok">Video y guía</span>' : e.guia ? '<span class="chip guia">Guía lista</span>' : '<span class="chip">Próximamente</span>';
     const tag = e.vivo ? 'a' : 'div';
     return `<${tag} class="tarj ${e.vivo ? 'vivo' : 'apagada'}" ${e.vivo ? `href="video/${nn(v.n)}/"` : ''}><span class="num">${v.n}</span><div><h3>${esc(v.titulo)}</h3>${chip}</div></${tag}>`;
-  }).join('')}</div>`).join('');
+  }).join('')}</div>`; }).join('');
   return pagina({
     titulo: `${CURSO}: curso`,
     descripcion: 'Aprende Claude Code paso a paso hasta publicar tu propia plataforma, con videos y guías para descargar.',

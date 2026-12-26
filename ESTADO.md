@@ -2,6 +2,10 @@
 
 Curso **aparte** del de «Claude de cero a profesional» (`~/Documentos/PROYECTOS/curso-claude-web/`, pausado tras el video 7). No se mezclan carpetas, listas, sitios ni memoria. Sitio local: http://curso-claude-code.test/ (Valet; `valet link curso-claude-code` desde `sitio/`; icono `~/Escritorio/Claude-Code-curso.desktop`). Ver `LEEME.md`.
 
+## Estructura en dos partes (26-dic-2026, pedido del creador)
+- **Parte 1: Aprender Claude Code** (módulos 0 a 5, videos 1 a 44): primero se aprende Claude Code de cero a profesional, con ejercicios pequeños.
+- **Parte 2: El proyecto con Django 6** (módulos 6 a 10, videos 45 a 75): **después** de aprender Claude Code, se construye y publica la plataforma de cursos con todo lo aprendido. El sitio local las muestra con su encabezado (`## Parte N: título|nota` en `datos/lista-de-videos.md`).
+
 ## Decisiones del creador (25-dic-2026)
 - **Para YouTube y Facebook** (público; no es solo familia). Por eso: todo verificado, ejemplos propios, «no es material oficial de Anthropic», voz de IA avisada, música libre con crédito, sin copiar los libros (los de Packt son de uso personal: de ellos salen ideas, no texto).
 - **Meta:** aprender Claude Code de cero a profesional (el creador usa Claude Code en VS Code y su terminal, Debian 13).

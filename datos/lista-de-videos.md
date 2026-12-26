@@ -4,6 +4,8 @@ Videos de 6 a 9 minutos, para principiantes totales en Claude Code. Cada video t
 Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 = Learn Claude AI by Building 9 Projects, L4 = Learn React with TypeScript (apoyo: JavaScript y frontend opcional), L5 = Django 6 By Example (libro principal del proyecto), Docs = documentación oficial de Claude Code (code.claude.com), y los libros nuevos que el creador vaya sumando.
 **REGLA DE ORO: para cada video se consultan los 3 libros y la documentación oficial; de todo eso salen ideas, y el video es creación propia** (nada copiado de los libros).
 
+## Parte 1: Aprender Claude Code|De cero a manejarlo con seguridad y a nivel profesional, con ejercicios pequeños (módulos 0 a 5).
+
 ## Módulo 0: Antes de empezar
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
@@ -72,7 +74,9 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 43 | Tareas programadas y tu primer flujo automático | Un aviso diario | L1 c9, Docs |
 | 44 | Tu propio servidor MCP (opcional) | Uno propio | L1 c16, Docs |
 
-## Módulo 6: El proyecto, parte 1: la base
+## Parte 2: El proyecto con Django 6|Con todo lo aprendido, construimos y publicamos la plataforma de cursos en línea (módulos 6 a 10).
+
+## Módulo 6: Proyecto con Django 1: la base
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 45 | El proyecto: una plataforma de cursos (requisitos y plan) | El plan en plan mode | L5 c12, L2 c2, Docs |
@@ -83,7 +87,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 50 | Guardar archivos: video, PDF y EPUB | Subir un archivo | L5 c12, Docs |
 | 51 | Pruebas con pytest | Una prueba de la base | L5 c16, L2 c4, Docs |
 
-## Módulo 7: El proyecto, parte 2: la plataforma
+## Módulo 7: Proyecto con Django 2: la plataforma
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 52 | El catálogo de cursos | Ver tus cursos en la página | L5 c3, c12 |
