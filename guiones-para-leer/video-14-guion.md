@@ -165,7 +165,7 @@ Por eso, nunca pegues contraseñas ni claves en la conversación. Tampoco el con
 
 ## Buenos hábitos
 
-Y ahora, cuatro buenos hábitos.
+Y ahora, cinco buenos hábitos.
 
 Uno: una tarea por sesión. Cuando cambies de tema, usa clear.
 
@@ -173,9 +173,9 @@ Dos: mira el contexto de vez en cuando, sobre todo en sesiones largas.
 
 Tres: antes de compactar, apunta las decisiones importantes en un archivo.
 
-Y cuatro: si Claude se vuelve lento, o se olvida de cosas, es señal de que la mesa está llena.
+Cuatro: si Claude se vuelve lento, o se olvida de cosas, es señal de que la mesa está llena.
 
-Un último hábito: antes de cerrar una sesión larga, pídele a Claude que resuma lo hecho. Así, mañana empiezas sabiendo dónde quedaste.
+Y cinco: antes de cerrar una sesión larga, pídele a Claude que resuma lo hecho. Así, mañana empiezas sabiendo dónde quedaste.
 
 
 ## Si algo sale mal

@@ -79,12 +79,12 @@ f("Piénsalo así: la sesión es la mesa, y el archivo del proyecto es el cuader
 f("Y mientras tanto, cuidado: todo lo que escribes en una sesión se guarda en tu computadora.","guarda",golpe="opinion")
 f("Por eso, nunca pegues contraseñas ni claves en la conversación. Tampoco el contenido del punto env.","contraseñas",golpe="dato")
 # 11
-f("Y ahora, cuatro buenos hábitos.","hábitos",capitulo="Buenos hábitos",golpe="contraste")
+f("Y ahora, cinco buenos hábitos.","hábitos",capitulo="Buenos hábitos",golpe="contraste")
 f("Uno: una tarea por sesión. Cuando cambies de tema, usa clear.","tarea",golpe="dato")
 f("Dos: mira el contexto de vez en cuando, sobre todo en sesiones largas.","largas",golpe="opinion")
 f("Tres: antes de compactar, apunta las decisiones importantes en un archivo.","apunta",golpe="dato")
-f("Y cuatro: si Claude se vuelve lento, o se olvida de cosas, es señal de que la mesa está llena.","señal",golpe="opinion")
-f("Un último hábito: antes de cerrar una sesión larga, pídele a Claude que resuma lo hecho. Así, mañana empiezas sabiendo dónde quedaste.","resuma",golpe="dato")
+f("Cuatro: si Claude se vuelve lento, o se olvida de cosas, es señal de que la mesa está llena.","señal",golpe="opinion")
+f("Y cinco: antes de cerrar una sesión larga, pídele a Claude que resuma lo hecho. Así, mañana empiezas sabiendo dónde quedaste.","resuma",golpe="dato")
 # 12
 f("Si algo sale mal, respira. Ninguno de estos comandos borra tus archivos.","respira",capitulo="Si algo sale mal")
 f("Si Claude se ve muy lento, no es que esté roto: quizá la mesa está llena. Mira primero el contexto.","lento",golpe="dato")
