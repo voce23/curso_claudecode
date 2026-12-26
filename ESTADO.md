@@ -62,4 +62,6 @@ Canal nuevo **«Proyectos con Claude Code»** (@ProyectosConClaudeCode), eslogan
 - **Siguiente trabajo:** video 3 «Instalar todo en Debian: Node, Git, VS Code y Claude Code» (con salida real de la terminal y la comprobación de `ANTHROPIC_API_KEY` en un solo comando, promesa del video 2); luego tráiler del canal (30-45 s) si lo pide.
 
 ## Duración (26-dic-2026)
-**Cada video del curso dura 8 minutos o más** (8 a 10, sin relleno): el creador lo había dicho (razón: **monetizar**; los anuncios en medio del video solo entran en videos de 8 minutos o más) y los videos 1 (4:37) y 2 (4:13) salieron cortos. Desde el video 3 se cumple. Pendiente de preguntarle si quiere ampliar los videos 1 y 2 (hay que volver a hacer la voz y el render).
+**Cada video del curso dura 8 minutos o más** (8 a 10, sin relleno): el creador lo había dicho (razón: **monetizar**; los anuncios en medio del video solo entran en videos de 8 minutos o más) y los videos 1 (4:37) y 2 (4:13) salieron cortos. Desde el video 3 se cumple. Decisión (26-dic): los videos 1 y 2 se quedan como están; desde el 3 todos duran 8 minutos o más.
+
+- **Video 3 «Instalar todo en Debian»: HECHO el 26-dic** (9:03, final 60 fps, guía `guias/03.md`; /video/03/). Primer video de 8+ min. **Siguiente: video 4 «VS Code y su terminal, sin miedo».** Falta: miniaturas/textos de YouTube y Facebook del 3 (no hechos) y su revisión.
