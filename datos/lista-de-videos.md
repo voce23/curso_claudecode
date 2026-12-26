@@ -4,7 +4,7 @@ Videos de 8 a 10 minutos (mínimo 8, con contenido real y sin relleno; decisión
 Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 = Learn Claude AI by Building 9 Projects, L4 = Learn React with TypeScript (apoyo: JavaScript y frontend opcional), L5 = Django 6 By Example (libro principal del proyecto), L6 = Web Development with Django 6 (3.ª ed., guía por temas con ejercicios), Docs = documentación oficial de Claude Code (code.claude.com), y los libros nuevos que el creador vaya sumando.
 **REGLA DE ORO: para cada video se consultan los 3 libros y la documentación oficial; de todo eso salen ideas, y el video es creación propia** (nada copiado de los libros).
 
-**ORDEN DE PUBLICACIÓN (decisión del 26-dic-2026):** primero el proyecto con Django 6 (Parte 2), con seis videos «puente» de Claude Code adelantados, y después Claude Code a fondo (la continuación de la Parte 1). La plataforma se construye **primero en tu computadora (módulos 1 a 4)** y **se publica en remoto al terminar (módulo 5)**. Los números son el orden de publicación.
+**ORDEN DE PUBLICACIÓN (decisión del 26-dic-2026):** primero el proyecto con Django 6 (Parte 2), con seis videos «puente» de Claude Code adelantados, y después Claude Code a fondo (Parte 3). La plataforma se construye **primero en tu computadora (módulos 1 a 4)** y **se publica en remoto al terminar (módulo 5)**. Los números son el orden de publicación.
 
 ## Parte 1: Primeros pasos|Antes de empezar: qué es Claude Code, instalarlo, la terminal, tu primera sesión, seguridad y GitHub (módulo 0).
 
@@ -106,7 +106,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 61 | Un poco de JavaScript para la web (opcional) | Mostrar un mensaje en una página | L2 c1, L4 c1 |
 
 
-## Parte 1: Claude Code a fondo (continuación)|Lo que falta de Claude Code, de cero a profesional (módulos 7 a 11): seis videos ya se publicaron dentro del proyecto.
+## Parte 3: Claude Code a fondo|Lo que falta de Claude Code, de cero a profesional (módulos 7 a 11); seis de sus videos ya se publicaron dentro del proyecto de la Parte 2.
 
 ## Módulo 7: Control y seguridad
 | # | Video | Práctica | Fuente |
