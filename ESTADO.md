@@ -48,3 +48,6 @@ Curso **aparte** del de «Claude de cero a profesional» (`~/Documentos/PROYECTO
 ## Pendiente largo plazo
 - Antes de publicar el curso: reverificar todo con la documentación oficial vigente, aclarar que no es oficial, revisar música y voz (etiqueta de IA), y una pasada legal (no es asesoría legal).
 - Módulo 8: investigar qué pasarela de pago funciona en Bolivia antes de grabarlo.
+
+## Publicación (26-dic-2026)
+Videos 1 y 2 preparados para YouTube y Facebook en `CODE ART/salida/<proyecto>/youtube/` (3 miniaturas A/B/C, título, descripción con capítulos y fuentes, etiquetas, comentario fijado) y `facebook/` (portada vertical 1080×1920, texto, comentario). Las miniaturas se dibujan con `herramientas/miniaturas.mjs` y `video/miniaturas.js` de cada proyecto. El creador los sube él mismo (nada se publica solo). Falta: sus decisiones (título, miniatura principal) y las capturas de estadísticas a 24-48 h y 7 días.
