@@ -66,7 +66,8 @@ f("Y para el día a día: ordenar carpetas, renombrar archivos, automatizar lo r
 f("En este curso vamos a usarlo de verdad.","verdad",capitulo="Lo que vamos a construir")
 f("Construiremos, módulo por módulo, una plataforma de cursos en línea.","plataforma",golpe="dato")
 f("Con cursos gratis y de pago, y cada lección con su video, su texto, y su PDF y su EPUB para descargar.","EPUB",golpe="dato")
-f("La haremos con Next.js, y con Claude Code como tu compañero de trabajo.","compañero")
+f("La haremos con Django, un conjunto de herramientas de Python para crear páginas web.","Django")
+f("Y con Claude Code como tu compañero de trabajo.","compañero")
 # 11b
 f("Así será el camino.","camino",capitulo="El camino del curso")
 f("Primero, instalarlo y usarlo con seguridad.","instalarlo")
@@ -84,7 +85,7 @@ f("Y anota tres tareas que le pedirías a Claude Code.","tres",golpe="dato")
 f("No importa si no sabes cómo se hacen: de eso trata el curso.","curso")
 f("En el siguiente video: los planes, los costos y los límites, sin cosas ocultas.","siguiente",golpe="opinion")
 
-sub=[("VS Code","ve ese cod"),("Next.js","Néxt jota ese"),("PDF","pe de efe"),("EPUB","i pab"),("Anthropic","Antrópic"),("Claude","Clod"),("Cowork","Cauwork"),("claude.ai","clod punto a i")]
+sub=[("VS Code","ve ese cod"),("Django","Yango"),("PDF","pe de efe"),("EPUB","i pab"),("Anthropic","Antrópic"),("Claude","Clod"),("Cowork","Cauwork"),("claude.ai","clod punto a i")]
 out=[]
 for t,c,k in F:
     assert c in t,(c,t)

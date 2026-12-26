@@ -137,7 +137,7 @@ function portada(mods) {
     titulo: `${CURSO}: curso`,
     descripcion: 'Aprende Claude Code paso a paso hasta publicar tu propia plataforma, con videos y guías para descargar.',
     cuerpo: `<main class="ancho"><section class="heroe"><h1>Aprende <em>Claude Code</em> desde cero hasta publicar tu plataforma</h1>
-<p>Un video por clase, con su guía para descargar en PDF o EPUB. Cada clase termina con una práctica, y todo el curso construye un solo proyecto real: una plataforma de cursos en línea con Next.js.</p></section>
+<p>Un video por clase, con su guía para descargar en PDF o EPUB. Cada clase termina con una práctica, y todo el curso construye un solo proyecto real: una plataforma de cursos en línea con Django.</p></section>
 <div class="pasos"><div class="paso"><b>1</b><p>Mira el video.</p></div><div class="paso"><b>2</b><p>Si algo no quedó claro, descarga la guía y léela con calma.</p></div><div class="paso"><b>3</b><p>Haz la práctica del final. Es lo que de verdad enseña.</p></div></div>
 <p style="color:var(--suave)">${disponibles} de ${total} clases listas.</p>${secciones}</main>`
   });

@@ -1,7 +1,7 @@
 # Curso «Claude Code de cero a profesional» (YouTube y Facebook; proyecto aparte)
 
-Videos de 6 a 9 minutos, para principiantes totales en Claude Code. Cada video termina con una práctica y todo el curso construye **un solo proyecto real**: una plataforma de cursos en línea con Next.js (cursos gratis y de pago; cada lección con su video, su contenido escrito y su PDF y EPUB para descargar).
-Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 = Learn Claude AI by Building 9 Projects, Docs = documentación oficial de Claude Code (code.claude.com), y los libros nuevos que el creador vaya sumando.
+Videos de 6 a 9 minutos, para principiantes totales en Claude Code. Cada video termina con una práctica y todo el curso construye **un solo proyecto real**: una plataforma de cursos en línea con **Django 6** y PostgreSQL (cursos gratis y de pago; cada lección con su video, su contenido escrito y su PDF y EPUB para descargar).
+Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 = Learn Claude AI by Building 9 Projects, L4 = Learn React with TypeScript (apoyo: JavaScript y frontend opcional), L5 = Django 6 By Example (libro principal del proyecto), Docs = documentación oficial de Claude Code (code.claude.com), y los libros nuevos que el creador vaya sumando.
 **REGLA DE ORO: para cada video se consultan los 3 libros y la documentación oficial; de todo eso salen ideas, y el video es creación propia** (nada copiado de los libros).
 
 ## Módulo 0: Antes de empezar
@@ -37,14 +37,14 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 20 | El estilo de tu proyecto: convenciones que Claude respeta | Tus convenciones por escrito | L2 c2, Docs |
 | 21 | Graphify: un mapa de tu proyecto que Claude puede consultar | Hacer el grafo de una carpeta y hacerle una pregunta | Docs, graphify |
 
-## Módulo 3: La web mínima (puedes saltarlo si ya la sabes)
+## Módulo 3: La web y Python mínimos (puedes saltarlo si ya los sabes)
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 22 | Cómo funciona una página web: navegador, servidor y base de datos | Dibujar el recorrido de una página | L2 c1 |
 | 23 | HTML y CSS leídos con Claude | Cambiar una página | L2 c1, c2 |
-| 24 | JavaScript y TypeScript sin miedo | Leer una función | L2 c1 |
-| 25 | Node y npm: instalar cosas sin romper nada | Crear un proyecto desde cero | Docs |
-| 26 | Git y GitHub: guardar tu trabajo | Tu primer repositorio | L1 c10, Docs |
+| 24 | Python sin miedo: variables, funciones y archivos | Leer una función | L5 c1, Docs |
+| 25 | Entornos virtuales y pip: instalar cosas sin romper nada | Crear un proyecto desde cero | L5 c1, Docs |
+| 26 | Un poco de JavaScript para la web (solo lo necesario) | Mostrar un mensaje en una página | L2 c1, L4 c1 |
 | 27 | Leer código que no escribiste | Revisar 20 líneas de Claude | L2 c4 |
 
 ## Módulo 4: El flujo de trabajo profesional
@@ -75,44 +75,44 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 ## Módulo 6: El proyecto, parte 1: la base
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 45 | El proyecto: una plataforma de cursos (requisitos y plan) | El plan en plan mode | L2 c2, Docs |
-| 46 | Crear la app con Next.js | La app corriendo en tu computadora | L2 c1, Docs |
-| 47 | La base de datos: PostgreSQL y Prisma | Tu primera tabla | L2 c6, Docs |
-| 48 | Cuentas: registro e inicio de sesión | Crear una cuenta de prueba | L2 c6, Docs |
-| 49 | Cursos y lecciones: el modelo de datos | Cargar un curso de prueba | L2 c6 |
-| 50 | Guardar archivos: video, PDF y EPUB | Subir un archivo | Docs |
-| 51 | Pruebas de la base | Una prueba de la base | L2 c4, Docs |
+| 45 | El proyecto: una plataforma de cursos (requisitos y plan) | El plan en plan mode | L5 c12, L2 c2, Docs |
+| 46 | Crear el proyecto con Django | La app corriendo en tu computadora | L5 c1, Docs |
+| 47 | Modelos y migraciones: la base de datos con PostgreSQL | Tu primera tabla | L5 c1, c2, Docs |
+| 48 | Cuentas: registro e inicio de sesión | Crear una cuenta de prueba | L5 c4, Docs |
+| 49 | Cursos, módulos y lecciones: el modelo de datos | Cargar un curso de prueba | L5 c12 |
+| 50 | Guardar archivos: video, PDF y EPUB | Subir un archivo | L5 c12, Docs |
+| 51 | Pruebas con pytest | Una prueba de la base | L5 c16, L2 c4, Docs |
 
 ## Módulo 7: El proyecto, parte 2: la plataforma
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 52 | El catálogo de cursos | Ver tus cursos en la página | L2 c5, c6 |
-| 53 | La página de una lección: video y contenido escrito | Una lección completa | L2 c5, c6 |
-| 54 | Descargas de PDF y EPUB | Descargar el PDF de una lección | Docs |
-| 55 | Cursos gratis y de pago: quién ve qué | Un curso de pago bloqueado | L2 c6 |
-| 56 | El panel de administración | Crear un curso desde el panel | L2 c6 |
-| 57 | Diseño con Tailwind y accesibilidad | Mejorar una pantalla | L2 c5 |
-| 58 | SEO y velocidad | Medir tu página | Docs |
-| 59 | Publicar tus propios cursos en tu plataforma | Cargar uno de verdad | L2 c6 |
+| 52 | El catálogo de cursos | Ver tus cursos en la página | L5 c3, c12 |
+| 53 | La página de una lección: video y contenido escrito | Una lección completa | L5 c12 |
+| 54 | Descargas protegidas de PDF y EPUB | Descargar el PDF de una lección | L5 c12, Docs |
+| 55 | Cursos gratis y de pago: quién ve qué | Un curso de pago bloqueado | L5 c9, c12 |
+| 56 | El panel de administración de Django (ya viene hecho) | Crear un curso desde el panel | L5 c13, Docs |
+| 57 | Diseño con Tailwind y accesibilidad | Mejorar una pantalla | Docs |
+| 58 | SEO, caché y velocidad | Medir tu página | L5 c14, Docs |
+| 59 | Publicar tus propios cursos en tu plataforma | Cargar uno de verdad | L5 c13 |
 
 ## Módulo 8: Pagos y negocio
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 60 | Cobrar: opciones que funcionan en Bolivia (se investiga antes) | Elegir cómo cobrarás | Docs, investigación |
-| 61 | Correos y avisos automáticos | Un correo de bienvenida | Docs |
+| 60 | Cobrar: opciones que funcionan en Bolivia (se investiga antes) | Elegir cómo cobrarás | L5 c8, c9, investigación |
+| 61 | Correos y avisos automáticos | Un correo de bienvenida | L5 c9, Docs |
 | 62 | Términos, privacidad y tus responsabilidades | Tus textos legales (no es asesoría legal) | L3 c1 |
 
 ## Módulo 9: Calidad y publicación en línea
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 63 | Variables de entorno y secretos | Sacar las claves del código | L1 c10, Docs |
-| 64 | Docker en simple | Tu app en un contenedor | Docs |
-| 65 | Un servidor Debian: HTTPS, dominio y proxy | Servidor listo | Docs |
+| 63 | Variables de entorno y secretos (settings y .env) | Sacar las claves del código | L1 c10, L5 c19, Docs |
+| 64 | Docker en simple | Tu app en un contenedor | L5 c19, Docs |
+| 65 | Un servidor Debian: gunicorn, nginx, HTTPS y dominio | Servidor listo | L5 c19, Docs |
 | 66 | La base en producción y las copias de seguridad | Hacer y restaurar una copia | Docs |
 | 67 | Publicación automática con GitHub Actions | Un flujo de publicación | Docs |
-| 68 | Seguridad: revisar tu app como lo haría un atacante | Una revisión con Claude | L3 c1, Docs |
+| 68 | Seguridad: revisar tu app como lo haría un atacante | Una revisión con Claude y con las comprobaciones de Django | L3 c1, L5 c19, Docs |
 | 69 | Rendimiento y costos reales | Tu presupuesto mensual | Docs |
-| 70 | El día del lanzamiento: publicar en línea | Tu plataforma en línea | Docs |
+| 70 | El día del lanzamiento: publicar en línea | Tu plataforma en línea | L5 c19, Docs |
 
 ## Módulo 10: Nivel profesional
 | # | Video | Práctica | Fuente |
@@ -120,5 +120,5 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 71 | Trabajar en paralelo: worktrees y subagentes | Dos tareas a la vez | Docs |
 | 72 | El Agent SDK: tu propia herramienta con Claude | Una herramienta pequeña | Docs |
 | 73 | Claude Code en el CI: revisiones automáticas | Una revisión automática | Docs |
-| 74 | Separar la API con NestJS (opcional) | Una ruta en NestJS | Docs |
+| 74 | Una API REST con Django REST Framework (opcional) | Una ruta de la API | L5 c15, Docs |
 | 75 | Buenas prácticas, portafolio y qué sigue | Tu plan de los próximos 3 meses | L1, L2, Docs |
