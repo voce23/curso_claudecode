@@ -4,7 +4,7 @@ Videos de 8 a 10 minutos (mínimo 8, con contenido real y sin relleno; decisión
 Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 = Learn Claude AI by Building 9 Projects, L4 = Learn React with TypeScript (apoyo: JavaScript y frontend opcional), L5 = Django 6 By Example (libro principal del proyecto), L6 = Web Development with Django 6 (3.ª ed., guía por temas con ejercicios), Docs = documentación oficial de Claude Code (code.claude.com), y los libros nuevos que el creador vaya sumando.
 **REGLA DE ORO: para cada video se consultan los 3 libros y la documentación oficial; de todo eso salen ideas, y el video es creación propia** (nada copiado de los libros).
 
-**ORDEN DE PUBLICACIÓN (decisión del 26-dic-2026):** primero el proyecto con Django 6 (Parte 2), con seis videos «puente» de Claude Code adelantados, y después Claude Code a fondo (la continuación de la Parte 1). La plataforma se construye **primero en tu computadora (módulos 6 a 9)** y **se publica en remoto al terminar (módulo 10)**. Los números son el orden de publicación.
+**ORDEN DE PUBLICACIÓN (decisión del 26-dic-2026):** primero el proyecto con Django 6 (Parte 2), con seis videos «puente» de Claude Code adelantados, y después Claude Code a fondo (la continuación de la Parte 1). La plataforma se construye **primero en tu computadora (módulos 1 a 4)** y **se publica en remoto al terminar (módulo 5)**. Los números son el orden de publicación.
 
 ## Parte 1: Primeros pasos|Antes de empezar: qué es Claude Code, instalarlo, la terminal, tu primera sesión, seguridad y GitHub (módulo 0).
 
@@ -21,9 +21,9 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 8 | Guardar tu trabajo en GitHub: tu copia de seguridad | Subir tu primera carpeta a GitHub | L1 c10, Docs |
 
 
-## Parte 2: El proyecto con Django 6|Construimos la plataforma de cursos primero en tu computadora (módulos 6 a 9) y, al terminarla, la publicamos en línea (módulo 10). Incluye seis videos «puente» de Claude Code, justo cuando se necesitan.
+## Parte 2: Creando una plataforma de cursos online con Django 6|Construimos la plataforma de cursos primero en tu computadora (módulos 1 a 4) y, al terminarla, la publicamos en línea (módulo 5). Incluye seis videos «puente» de Claude Code, justo cuando se necesitan.
 
-## Módulo 6: Tu computadora y la web mínima
+## Módulo 1: Tu computadora y la web mínima
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 9 | Cómo funciona una página web: navegador, servidor y base de datos | Dibujar el recorrido de una página | L2 c1, L5 c1, L6 c1 |
@@ -33,7 +33,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 13 | PostgreSQL en tu computadora: instalarlo y activarlo | Crear tu primera base de datos | L5 c1, L6 c2, Docs |
 
 
-## Módulo 7: La base del proyecto
+## Módulo 2: La base del proyecto
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 14 | Cómo funciona una sesión: contexto, /clear y /compact (puente de Claude Code) | Ver cuánto «recuerda» una sesión | Docs |
@@ -54,7 +54,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 29 | Cuando Claude se equivoca: pedir de nuevo, rebobinar y empezar limpio (puente de Claude Code) | Recuperarte de un error | Docs |
 
 
-## Módulo 8: La plataforma
+## Módulo 3: La plataforma
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 30 | El catálogo de cursos | Ver tus cursos en la página | L5 c3, c12, L6 c11 |
@@ -71,7 +71,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 41 | Ensayo general: tu plataforma «como en producción», en tu computadora | Correrla con gunicorn y nginx | L5 c19, L6 c15, Docs |
 
 
-## Módulo 9: Cobrar y negocio
+## Módulo 4: Cobrar y negocio
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 42 | Cobrar en Bolivia: investigar y elegir cómo (se investiga antes) | Elegir cómo cobrarás | L5 c8, c9, investigación |
@@ -80,7 +80,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 45 | Términos, privacidad y tus responsabilidades | Tus textos legales (no es asesoría legal) | L3 c11, Docs |
 
 
-## Módulo 10: Publicación en línea (aquí se sube a remoto)
+## Módulo 5: Publicación en línea (aquí se sube a remoto)
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 46 | Variables de entorno y secretos (settings y .env) | Sacar las claves del código | L1 c10, L5 c19, L6 c15, Docs |
@@ -95,7 +95,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 55 | El día del lanzamiento: publicar en línea | Tu plataforma en línea | L5 c19, Docs |
 
 
-## Módulo 11: Cierre y extras
+## Módulo 6: Cierre y extras
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 56 | Claude Code en el CI: revisiones automáticas de tu proyecto | Una revisión automática | Docs |
@@ -106,9 +106,9 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 61 | Un poco de JavaScript para la web (opcional) | Mostrar un mensaje en una página | L2 c1, L4 c1 |
 
 
-## Parte 1: Claude Code a fondo (continuación)|Lo que falta de Claude Code, de cero a profesional (módulos 1 a 5): seis videos ya se publicaron dentro del proyecto.
+## Parte 1: Claude Code a fondo (continuación)|Lo que falta de Claude Code, de cero a profesional (módulos 7 a 11): seis videos ya se publicaron dentro del proyecto.
 
-## Módulo 1: Control y seguridad
+## Módulo 7: Control y seguridad
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 62 | Leer un proyecto: pedirle que te explique el código | Explicar un proyecto desconocido | L1 c3, Docs |
@@ -117,7 +117,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 65 | Modelos, esfuerzo y costo por sesión | Comparar dos modelos en una tarea | Docs |
 
 
-## Módulo 2: Memoria y reglas, con graphify
+## Módulo 8: Memoria y reglas, con graphify
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 66 | /init y cómo mejorar lo que genera | Mejorar un CLAUDE.md | L1 c5, Docs |
@@ -127,7 +127,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 70 | Graphify: un mapa de tu proyecto que Claude puede consultar | Hacer el grafo de una carpeta y hacerle una pregunta | Docs, graphify |
 
 
-## Módulo 3: El flujo de trabajo profesional
+## Módulo 9: El flujo de trabajo profesional
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 71 | El ciclo: explorar, planear, hacer y verificar | Una mejora completa | L2 c2, c4, Docs |
@@ -139,7 +139,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 77 | Refactorizar sin romper nada | Ordenar un archivo | L2 c4 |
 
 
-## Módulo 4: Ampliar Claude Code
+## Módulo 10: Ampliar Claude Code
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 78 | Slash commands propios | Crear uno | L1 c6, Docs |
@@ -153,7 +153,7 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 86 | Tu propio servidor MCP (opcional) | Uno propio | L1 c16, Docs |
 
 
-## Módulo 5: Claude Code a nivel profesional
+## Módulo 11: Claude Code a nivel profesional
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
 | 87 | Trabajar en paralelo: worktrees y subagentes | Dos tareas a la vez | L1 c20, Docs |
