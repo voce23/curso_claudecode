@@ -1,0 +1,9 @@
+# no se sube: los videos pesados, el sitio generado y el texto de los libros de Packt (derechos de autor)
+media/*.mp4
+media/*.jpg
+sitio/
+herramientas/libros-texto/
+node_modules/
+.env
+.env.*
+*.log
