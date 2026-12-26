@@ -58,3 +58,5 @@ Como funciona la web (MDN): https://developer.mozilla.org/en-US/docs/Learn_web_d
 HTTP, una guia (MDN): https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview
 Codigos de estado HTTP (MDN): https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status
 Django, vision general: https://docs.djangoproject.com/en/6.0/intro/overview/
+
+NOTA: example.com es un sitio de ejemplo y su contenido puede cambiar con el tiempo (la direccion IP, las fechas y hasta el texto de la pagina). Si ves algo un poco distinto, es normal.
