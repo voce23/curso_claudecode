@@ -54,3 +54,9 @@ Videos 1 y 2 preparados para YouTube y Facebook en `CODE ART/salida/<proyecto>/y
 
 ## Canal de YouTube (26-dic-2026)
 Canal nuevo **«Proyectos con Claude Code»** (@ProyectosConClaudeCode), eslogan «Para principiantes, paso a paso»: el curso es solo su primera serie; después vienen proyectos (web, apps, automatizaciones), novedades y trucos, sin salir del nicho Claude Code. Kit en `canal/` (banner, foto, marca de agua, `CANAL.md`). Lo crea el creador desde youtube.com/account → «Crear un canal» (ya tiene 4 canales: Maps That Reveal The World, Diabetes en Mapas, Mapas que revelan el mundo, The Real Math).
+
+## Dónde nos quedamos (26-dic-2026, fin del día)
+- **Hechos:** videos 1 y 2 (en el sitio local, con guía PDF/EPUB); miniaturas A/B/C, textos de YouTube y portadas/textos de Facebook de los dos (en `CODE ART/salida/<video>/youtube|facebook/`); kit del canal en `canal/` (`CANAL.md`, banner, foto, marca de agua).
+- **Canal:** «Proyectos con Claude Code» (@ProyectosConClaudeCode), «Para principiantes, paso a paso». El creador lo estaba creando en YouTube (ya tiene 4 canales en la cuenta). Última cosa: **no le dejaba subir la miniatura**; lo más probable es que falte **verificar el teléfono** (youtube.com/verify, dentro del canal nuevo). También debe subir el banner nuevo (reajustado para que no se corte) y llenar «Configuración predeterminada» (título vacío, descripción base, visibilidad privada, categoría Educación, español).
+- **Pendiente del creador:** crear/terminar el canal y verificarlo; subir los videos 1 y 2; decidir si el repositorio `curso_claudecode` (hoy público) se enlaza o pasa a privado; revisar la pronunciación «Yango» (Django); correo de contacto del canal.
+- **Siguiente trabajo:** video 3 «Instalar todo en Debian: Node, Git, VS Code y Claude Code» (con salida real de la terminal y la comprobación de `ANTHROPIC_API_KEY` en un solo comando, promesa del video 2); luego tráiler del canal (30-45 s) si lo pide.
