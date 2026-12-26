@@ -63,47 +63,50 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 | 33 | Guardar archivos: video, PDF y EPUB | Subir un archivo | L6 c8, c13, L5 c12, Docs |
 | 34 | Descargas protegidas de PDF y EPUB | Descargar el PDF de una lección | L5 c12, L6 c13, Docs |
 | 35 | El área del instructor: crear y ordenar cursos | Crear un curso con sus lecciones | L5 c12, c13, L6 c11 |
-| 36 | Inscripción y «Mis cursos», con progreso | Inscribirte y marcar una lección | L5 c12 |
-| 37 | Cursos gratis y de pago: quién ve qué | Un curso de pago bloqueado | L6 c9, L5 c9, c12 |
-| 38 | Diseño con Tailwind y accesibilidad | Mejorar una pantalla | Docs |
-| 39 | SEO, caché y velocidad | Medir tu página | L5 c14, Docs |
-| 40 | Importar los videos de este curso con un comando y publicar tu primer curso | Cargar un curso de verdad | L5 c13, L6 c13 |
-| 41 | Ensayo general: tu plataforma «como en producción», en tu computadora | Correrla con gunicorn y nginx | L5 c19, L6 c15, Docs |
+| 36 | El panel del dueño: administrar todo desde un solo lugar (secciones, roles y permisos) | Entrar al panel como dueño y como instructor | L6 c4, c10, L5 c13, Docs |
+| 37 | Editar la web desde el panel: inicio, páginas y menús | Cambiar el título de tu inicio y un menú sin tocar código | L5 c13, L6 c4, Docs |
+| 38 | Apariencia y ajustes desde el panel: logo, colores, pie de página, avisos, preguntas frecuentes, testimonios y SEO | Cambiar el logo y el color de tu web desde el panel | L5 c13, L6 c11, Docs |
+| 39 | Inscripción y «Mis cursos», con progreso | Inscribirte y marcar una lección | L5 c12 |
+| 40 | Cursos gratis y de pago: quién ve qué | Un curso de pago bloqueado | L6 c9, L5 c9, c12 |
+| 41 | Diseño con Tailwind y accesibilidad | Mejorar una pantalla | Docs |
+| 42 | SEO, caché y velocidad | Medir tu página | L5 c14, Docs |
+| 43 | Importar los videos de este curso con un comando y publicar tu primer curso | Cargar un curso de verdad | L5 c13, L6 c13 |
+| 44 | Ensayo general: tu plataforma «como en producción», en tu computadora | Correrla con gunicorn y nginx | L5 c19, L6 c15, Docs |
 
 
 ## Módulo 4: Cobrar y negocio
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 42 | Cobrar en Bolivia: investigar y elegir cómo (se investiga antes) | Elegir cómo cobrarás | L5 c8, c9, investigación |
-| 43 | Pedidos y pagos con comprobante: aprobación manual desde el panel | Un pago aprobado | L5 c8, c9, c10, L6 c9 |
-| 44 | Correos y avisos automáticos (tareas en segundo plano de Django 6) | Un correo de bienvenida | L5 c9, L6, Docs |
-| 45 | Términos, privacidad y tus responsabilidades | Tus textos legales (no es asesoría legal) | L3 c11, Docs |
+| 45 | Cobrar en Bolivia: investigar y elegir cómo (se investiga antes) | Elegir cómo cobrarás | L5 c8, c9, investigación |
+| 46 | Pedidos y pagos con comprobante: aprobación manual desde el panel | Un pago aprobado | L5 c8, c9, c10, L6 c9 |
+| 47 | Correos y avisos automáticos (tareas en segundo plano de Django 6) | Un correo de bienvenida | L5 c9, L6, Docs |
+| 48 | Términos, privacidad y tus responsabilidades | Tus textos legales (no es asesoría legal) | L3 c11, Docs |
 
 
 ## Módulo 5: Publicación en línea (aquí se sube a remoto)
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 46 | Variables de entorno y secretos (settings y .env) | Sacar las claves del código | L1 c10, L5 c19, L6 c15, Docs |
-| 47 | Seguridad: revisar tu app como lo haría un atacante | Una revisión con Claude y con check --deploy | L3 c11, L5 c19, Docs |
-| 48 | El servidor y el dominio: qué comprar y cómo prepararlos (proveedor, dominio, DNS y SSH) | Servidor y dominio listos | L5 c19, L6 c15, Docs, investigación |
-| 49 | Tu instalador: un script que prepara el servidor (nginx, gunicorn, PostgreSQL y HTTPS) con un comando | Instalar tu plataforma en un servidor nuevo con un solo comando | L5 c19, L6 c15, Docs |
-| 50 | Publicar y actualizar con un comando (y volver atrás si algo falla) | Una actualización publicada y deshecha | L5 c19, Docs |
-| 51 | La base en producción y las copias de seguridad | Hacer y restaurar una copia | Docs |
-| 52 | Publicación automática con GitHub Actions | Un flujo de publicación | Docs |
-| 53 | Monitoreo y registros: saber si tu sitio se cayó | Un aviso de caída | Docs |
-| 54 | Rendimiento y costos reales | Tu presupuesto mensual | Docs |
-| 55 | El día del lanzamiento: publicar en línea | Tu plataforma en línea | L5 c19, Docs |
+| 49 | Variables de entorno y secretos (settings y .env) | Sacar las claves del código | L1 c10, L5 c19, L6 c15, Docs |
+| 50 | Seguridad: revisar tu app como lo haría un atacante | Una revisión con Claude y con check --deploy | L3 c11, L5 c19, Docs |
+| 51 | El servidor y el dominio: qué comprar y cómo prepararlos (proveedor, dominio, DNS y SSH) | Servidor y dominio listos | L5 c19, L6 c15, Docs, investigación |
+| 52 | Tu instalador: un script que prepara el servidor (nginx, gunicorn, PostgreSQL y HTTPS) con un comando | Instalar tu plataforma en un servidor nuevo con un solo comando | L5 c19, L6 c15, Docs |
+| 53 | Publicar y actualizar con un comando (y volver atrás si algo falla) | Una actualización publicada y deshecha | L5 c19, Docs |
+| 54 | La base en producción y las copias de seguridad | Hacer y restaurar una copia | Docs |
+| 55 | Publicación automática con GitHub Actions | Un flujo de publicación | Docs |
+| 56 | Monitoreo y registros: saber si tu sitio se cayó | Un aviso de caída | Docs |
+| 57 | Rendimiento y costos reales | Tu presupuesto mensual | Docs |
+| 58 | El día del lanzamiento: publicar en línea | Tu plataforma en línea | L5 c19, Docs |
 
 
 ## Módulo 6: Cierre y extras
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 56 | Claude Code en el CI: revisiones automáticas de tu proyecto | Una revisión automática | Docs |
-| 57 | Buenas prácticas, portafolio y qué sigue | Tu plan de los próximos 3 meses | L1, L2, Docs |
-| 58 | Docker en simple (opcional) | Tu app en un contenedor | L5 c19, Docs |
-| 59 | Una API REST con Django REST Framework (opcional) | Una ruta de la API | L5 c15, L6 c12, Docs |
-| 60 | Un asistente de IA dentro de la lección (opcional) | Una pregunta sobre una lección | L5 c17, Docs |
-| 61 | Un poco de JavaScript para la web (opcional) | Mostrar un mensaje en una página | L2 c1, L4 c1 |
+| 59 | Claude Code en el CI: revisiones automáticas de tu proyecto | Una revisión automática | Docs |
+| 60 | Buenas prácticas, portafolio y qué sigue | Tu plan de los próximos 3 meses | L1, L2, Docs |
+| 61 | Docker en simple (opcional) | Tu app en un contenedor | L5 c19, Docs |
+| 62 | Una API REST con Django REST Framework (opcional) | Una ruta de la API | L5 c15, L6 c12, Docs |
+| 63 | Un asistente de IA dentro de la lección (opcional) | Una pregunta sobre una lección | L5 c17, Docs |
+| 64 | Un poco de JavaScript para la web (opcional) | Mostrar un mensaje en una página | L2 c1, L4 c1 |
 
 
 ## Parte 3: Claude Code a fondo|Lo que falta de Claude Code, de cero a profesional (módulos 7 a 11); seis de sus videos ya se publicaron dentro del proyecto de la Parte 2.
@@ -111,52 +114,52 @@ Fuentes: L1 = Claude Code for Non-Programmers, L2 = Build with Claude Code, L3 =
 ## Módulo 7: Control y seguridad
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 62 | Leer un proyecto: pedirle que te explique el código | Explicar un proyecto desconocido | L1 c3, Docs |
-| 63 | Permisos y modos: qué puede hacer sin preguntarte | Configurar tus permisos | L1 c10, Docs |
-| 64 | Leer código que no escribiste | Revisar 20 líneas de Claude | L2 c4 |
-| 65 | Modelos, esfuerzo y costo por sesión | Comparar dos modelos en una tarea | Docs |
+| 65 | Leer un proyecto: pedirle que te explique el código | Explicar un proyecto desconocido | L1 c3, Docs |
+| 66 | Permisos y modos: qué puede hacer sin preguntarte | Configurar tus permisos | L1 c10, Docs |
+| 67 | Leer código que no escribiste | Revisar 20 líneas de Claude | L2 c4 |
+| 68 | Modelos, esfuerzo y costo por sesión | Comparar dos modelos en una tarea | Docs |
 
 
 ## Módulo 8: Memoria y reglas, con graphify
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 66 | /init y cómo mejorar lo que genera | Mejorar un CLAUDE.md | L1 c5, Docs |
-| 67 | Reglas por carpeta y por tema | Una regla solo para una carpeta | Docs |
-| 68 | La memoria automática: qué guarda y cómo revisarla | Revisar lo que recuerda | Docs |
-| 69 | El estilo de tu proyecto: convenciones que Claude respeta | Tus convenciones por escrito | L2 c2, Docs |
-| 70 | Graphify: un mapa de tu proyecto que Claude puede consultar | Hacer el grafo de una carpeta y hacerle una pregunta | Docs, graphify |
+| 69 | /init y cómo mejorar lo que genera | Mejorar un CLAUDE.md | L1 c5, Docs |
+| 70 | Reglas por carpeta y por tema | Una regla solo para una carpeta | Docs |
+| 71 | La memoria automática: qué guarda y cómo revisarla | Revisar lo que recuerda | Docs |
+| 72 | El estilo de tu proyecto: convenciones que Claude respeta | Tus convenciones por escrito | L2 c2, Docs |
+| 73 | Graphify: un mapa de tu proyecto que Claude puede consultar | Hacer el grafo de una carpeta y hacerle una pregunta | Docs, graphify |
 
 
 ## Módulo 9: El flujo de trabajo profesional
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 71 | El ciclo: explorar, planear, hacer y verificar | Una mejora completa | L2 c2, c4, Docs |
-| 72 | Pedir cambios pequeños y seguros | Un cambio en 5 líneas | L2 c4 |
-| 73 | Pruebas automáticas: que Claude las escriba y tú las entiendas | Una prueba que falle y pase | L2 c4, Docs |
-| 74 | Depurar: de un error a la causa | Arreglar un error real | L2 c4 |
-| 75 | Revisar los cambios (diff) y hacer commits limpios | Un commit bien escrito | L1 c10, Docs |
-| 76 | Ramas y pull requests | Tu primer pull request | Docs |
-| 77 | Refactorizar sin romper nada | Ordenar un archivo | L2 c4 |
+| 74 | El ciclo: explorar, planear, hacer y verificar | Una mejora completa | L2 c2, c4, Docs |
+| 75 | Pedir cambios pequeños y seguros | Un cambio en 5 líneas | L2 c4 |
+| 76 | Pruebas automáticas: que Claude las escriba y tú las entiendas | Una prueba que falle y pase | L2 c4, Docs |
+| 77 | Depurar: de un error a la causa | Arreglar un error real | L2 c4 |
+| 78 | Revisar los cambios (diff) y hacer commits limpios | Un commit bien escrito | L1 c10, Docs |
+| 79 | Ramas y pull requests | Tu primer pull request | Docs |
+| 80 | Refactorizar sin romper nada | Ordenar un archivo | L2 c4 |
 
 
 ## Módulo 10: Ampliar Claude Code
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 78 | Slash commands propios | Crear uno | L1 c6, Docs |
-| 79 | Skills: instrucciones que se cargan solas | Una skill con archivos | L1 c17, L2 c8, Docs |
-| 80 | Subagentes: ayudantes con su propia tarea | Crear uno | L1 c8, L2 c7, Docs |
-| 81 | Hooks: que algo pase solo antes o después | Un hook | L1 c9, Docs |
-| 82 | MCP: conectar herramientas | Conectar una | L1 c7, L2 c8, Docs |
-| 83 | Plugins | Instalar y probar uno | Docs |
-| 84 | Claude Code sin pantalla: scripts y automatización | Un script que llame a Claude | Docs |
-| 85 | Tareas programadas y tu primer flujo automático | Un aviso diario | L1 c9, Docs |
-| 86 | Tu propio servidor MCP (opcional) | Uno propio | L1 c16, Docs |
+| 81 | Slash commands propios | Crear uno | L1 c6, Docs |
+| 82 | Skills: instrucciones que se cargan solas | Una skill con archivos | L1 c17, L2 c8, Docs |
+| 83 | Subagentes: ayudantes con su propia tarea | Crear uno | L1 c8, L2 c7, Docs |
+| 84 | Hooks: que algo pase solo antes o después | Un hook | L1 c9, Docs |
+| 85 | MCP: conectar herramientas | Conectar una | L1 c7, L2 c8, Docs |
+| 86 | Plugins | Instalar y probar uno | Docs |
+| 87 | Claude Code sin pantalla: scripts y automatización | Un script que llame a Claude | Docs |
+| 88 | Tareas programadas y tu primer flujo automático | Un aviso diario | L1 c9, Docs |
+| 89 | Tu propio servidor MCP (opcional) | Uno propio | L1 c16, Docs |
 
 
 ## Módulo 11: Claude Code a nivel profesional
 | # | Video | Práctica | Fuente |
 |---|---|---|---|
-| 87 | Trabajar en paralelo: worktrees y subagentes | Dos tareas a la vez | L1 c20, Docs |
-| 88 | El Agent SDK: tu propia herramienta con Claude | Una herramienta pequeña | Docs |
-| 89 | Hábitos de un profesional: costos, límites y errores comunes | Tu lista de hábitos | L1, L2, Docs |
+| 90 | Trabajar en paralelo: worktrees y subagentes | Dos tareas a la vez | L1 c20, Docs |
+| 91 | El Agent SDK: tu propia herramienta con Claude | Una herramienta pequeña | Docs |
+| 92 | Hábitos de un profesional: costos, límites y errores comunes | Tu lista de hábitos | L1, L2, Docs |
 
