@@ -2,14 +2,15 @@
 
 Curso **aparte** del de «Claude de cero a profesional» (`~/Documentos/PROYECTOS/curso-claude-web/`, pausado tras el video 7). No se mezclan carpetas, listas, sitios ni memoria. Sitio local: http://curso-claude-code.test/ (Valet; `valet link curso-claude-code` desde `sitio/`; icono `~/Escritorio/Claude-Code-curso.desktop`). Ver `LEEME.md`.
 
-## Estructura en dos partes (26-dic-2026, pedido del creador)
-- **Parte 1: Aprender Claude Code** (módulos 0 a 5, videos 1 a 44): primero se aprende Claude Code de cero a profesional, con ejercicios pequeños.
-- **Parte 2: El proyecto con Django 6** (módulos 6 a 10, videos 45 a 75): **después** de aprender Claude Code, se construye y publica la plataforma de cursos con todo lo aprendido. El sitio local las muestra con su encabezado (`## Parte N: título|nota` en `datos/lista-de-videos.md`).
+## Estructura en dos partes (26-dic-2026, «cada cosa en su lugar»)
+- **Parte 1: Aprender Claude Code** (módulos 0 a 5, videos 1 a 42): solo Claude Code, de cero a profesional, con ejercicios pequeños. M0 antes de empezar (1-8) · M1 control y seguridad (9-16) · M2 memoria y reglas, incluye graphify (17-22) · M3 flujo profesional (23-30) · M4 ampliar Claude Code (31-39) · M5 Claude Code a nivel profesional: paralelo, Agent SDK y hábitos (40-42).
+- **Parte 2: El proyecto con Django 6** (módulos 6 a 11, videos 43 a 76): **después** de aprender Claude Code. M6 Python y la web mínimos (43-47) · M7 proyecto 1, la base (48-54) · M8 proyecto 2, la plataforma (55-62) · M9 pagos y negocio (63-65) · M10 calidad y publicación en línea (66-73) · M11 cierre profesional: Claude Code en el CI, API REST opcional y qué sigue (74-76).
+- Criterio: lo de Python/web/Django va solo en la Parte 2; lo de Claude Code (incluido «Leer código que no escribiste», worktrees y Agent SDK) va solo en la Parte 1. El sitio local las muestra con su encabezado (`## Parte N: título|nota` en `datos/lista-de-videos.md`).
 
 ## Decisiones del creador (25-dic-2026)
 - **Para YouTube y Facebook** (público; no es solo familia). Por eso: todo verificado, ejemplos propios, «no es material oficial de Anthropic», voz de IA avisada, música libre con crédito, sin copiar los libros (los de Packt son de uso personal: de ellos salen ideas, no texto).
 - **Meta:** aprender Claude Code de cero a profesional (el creador usa Claude Code en VS Code y su terminal, Debian 13).
-- **Stack: DJANGO 6 + PostgreSQL (cambio del 26-dic-2026; antes se había elegido Next.js).** Motivos: el panel de administración, las cuentas, los formularios, la subida de archivos y la seguridad básica ya vienen incluidos; una sola aplicación y un solo lenguaje (Python); se parece a Laravel (que el creador conoce); se publica fácil en Debian con gunicorn + nginx; y encontró el libro principal del proyecto (L5). Plantillas de Django + Tailwind; API REST con Django REST Framework como video opcional (74). Next.js queda descartado (podría volver como frontend aparte, solo opcional). Videos de cursos de pago: archivos privados con enlaces firmados; los gratis pueden ir en YouTube.
+- **Stack: DJANGO 6 + PostgreSQL (cambio del 26-dic-2026; antes se había elegido Next.js).** Motivos: el panel de administración, las cuentas, los formularios, la subida de archivos y la seguridad básica ya vienen incluidos; una sola aplicación y un solo lenguaje (Python); se parece a Laravel (que el creador conoce); se publica fácil en Debian con gunicorn + nginx; y encontró el libro principal del proyecto (L5). Plantillas de Django + Tailwind; API REST con Django REST Framework como video opcional (75). Next.js queda descartado (podría volver como frontend aparte, solo opcional). Videos de cursos de pago: archivos privados con enlaces firmados; los gratis pueden ir en YouTube.
 - **Proyecto final (un solo hilo en todo el curso):** plataforma de cursos en línea con cursos **gratis y de pago**; cada lección con **su video, su contenido escrito, y PDF y EPUB descargables**. Se trabaja en local (con Valet como proxy) y al final se publica en remoto (servidor y dominio: se decide en el módulo 9; es un gasto suyo). Su sitio local de cursos (este) es el prototipo.
 - **Cada video:** consultar los **3 libros + la documentación oficial de Claude Code** (code.claude.com) y crear contenido propio; si el creador encuentra otro libro, lo suma a la biblioteca de consulta. Verificar siempre lo oficial antes de nombrar una función o un botón (Claude Code cambia rápido).
 - **Imagen de los videos:** el mismo estilo CODE ART 2D, pero con **terminal y código reales**: se ejecutan los comandos de verdad en un proyecto de demostración, se copia lo que sale y se dibuja (nada inventado; se avisa si se resume).
@@ -28,7 +29,7 @@ Curso **aparte** del de «Claude de cero a profesional» (`~/Documentos/PROYECTO
 
 ## Reglas de guardado (25-dic-2026, «es importante»)
 - **GitHub:** todo lo del curso se guarda en repositorios de GitHub (privados mientras se hace): (a) el material del curso (`curso-claude-code-web`: lista, guías, guiones, herramientas; NUNCA `media/*.mp4`, `sitio/` ni `libros-texto/`, que son de Packt), (b) el proyecto del curso (la plataforma), con un commit al final de cada video y una etiqueta (tag) al final de cada módulo, y (c) CODE ART (copia de seguridad; cuidado con las claves). Se enseña en el video 8 («Guardar tu trabajo en GitHub»).
-- **Graphify:** (regla de oro del creador) al empezar cada video, `graphify query`; al entregarlo, `graphify update .` y `graphify save-result` (en CODE ART y en la carpeta del proyecto de la plataforma una vez exista). Se enseña en el video 21.
+- **Graphify:** (regla de oro del creador) al empezar cada video, `graphify query`; al entregarlo, `graphify update .` y `graphify save-result` (en CODE ART y en la carpeta del proyecto de la plataforma una vez exista). Se enseña en el video 22.
 - **Antes de empujar nada a GitHub:** el creador confirma cuenta, repos privados y su nombre/correo para los commits; nunca claves, `.env`, PEGA-AQUI-* ni libros en un repo.
 
 ## GitHub (26-dic-2026): configurado y subido
@@ -36,7 +37,7 @@ Curso **aparte** del de «Claude de cero a profesional» (`~/Documentos/PROYECTO
 - Para subir: `git add -A && git commit -m "…" && git push` desde cada carpeta. CODE ART excluye `LIBROS-CLAUDE/`, `salida/`, videos, claves y copias fechadas del grafo. Los videos (salida ~17 GB, proyectos ~20 GB) NO caben en GitHub: necesitan copia en disco externo.
 
 ## Hecho
-- Carpeta, lista de 75 videos (`datos/lista-de-videos.md`), sitio local y icono. Ningún video todavía.
+- Carpeta, lista de 76 videos (`datos/lista-de-videos.md`), sitio local y icono. Ningún video todavía.
 
 ## Siguiente
 - **Video 1** «Qué es Claude Code (y qué no es)»: consultar libros + docs, escribir `idea.md` y guion, presentarlo al creador para su visto bueno.
