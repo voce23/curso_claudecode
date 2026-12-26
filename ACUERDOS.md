@@ -27,3 +27,8 @@ Resumen de todo lo acordado, al 26-dic-2026. Los detalles viven en `ESTADO.md`, 
 ## Contraseñas y claves
 - Las contraseñas que el creador da en el chat (por ejemplo, la de `sudo` o la propuesta para la base de datos local) **no se guardan en archivos, Git ni memoria**; se usan solo en el momento. La de la base de datos local va únicamente en el `.env` del LMS (que no se sube). Se le recomienda cambiarlas después.
 - Nunca se publica ni se envía nada en nombre del creador sin su permiso.
+
+## Panel del dueño (26-dic-2026)
+- Todo el LMS debe poder administrarse desde un **panel de administración por el dueño** (cursos, módulos, lecciones, archivos, usuarios y roles, pedidos y pagos, inscripciones, correos, textos legales, ajustes del sitio, copias). Es requisito de cada video de la Parte 2: lo que se construye se registra también en el panel.
+- Prototipo visual aprobado como boceto: https://claude.ai/artifact/1SBW4aaStRZSC2nKtKehXx (mapa, tablas, 6 pantallas y el panel del dueño).
+- **Panel completo (26-dic-2026, «eso tiene que ser completo, editable toda la web desde ese panel»):** el panel del dueño edita TODA la web, no solo los cursos: página de inicio (portada, secciones ordenables), páginas (Nosotros, Contacto…), menús, pie de página, banners y avisos, preguntas frecuentes, testimonios, apariencia (logo, colores), SEO y redes, imágenes, correos, textos legales y ajustes. Nada de la web queda fijo en el código. Propuesta pendiente de su sí: añadir 2-3 videos al módulo 3 (panel del dueño, contenido editable del sitio).
