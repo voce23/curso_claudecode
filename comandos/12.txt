@@ -58,9 +58,9 @@ cat requirements.txt
 printf '.venv/\n.env\n' > .gitignore
 git init -b main
 git add .
-git commit -m "Preparo mi entorno"
 git status
-# git status ya no menciona .venv (el entorno no se sube; cada computadora crea el suyo).
+# Deberias ver .gitignore y requirements.txt, pero NO la carpeta .venv (el entorno no se sube; cada computadora crea el suyo).
+git commit -m "Preparo mi entorno"
 # Si es tu primera vez con Git, configura tu nombre y correo como en el video 8.
 # Windows (PowerShell): crea .gitignore desde VS Code, o usa  Add-Content .gitignore ".venv/"  y  Add-Content .gitignore ".env"
 

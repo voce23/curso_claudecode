@@ -63,8 +63,8 @@ f("Cada vez que instales algo nuevo, repites este comando, y la lista se actuali
 f("Sexto paso: guardar el proyecto con Git.","guardar",capitulo="Sexto paso: guardar con Git",golpe="contraste")
 f("Primero, la barrera: crea el archivo punto gitignore, con dos renglones: punto venv, y punto env.","barrera",golpe="dato")
 f("El entorno virtual no se sube: pesa mucho, y cada computadora crea el suyo. Y el archivo punto env es donde irán los secretos.","pesa",golpe="opinion")
-f("Ahora: git init, guion b, main. Después, git add, un punto. Y git commit, guion m, y un mensaje corto.","init",golpe="dato")
-f("Qué debes ver: git status ya no menciona la carpeta punto venv, solo los archivos que importan.","status",golpe="opinion")
+f("Ahora: git init, guion b, main. Después, git add, un punto. Y mira lo que hay con git status.","init",golpe="dato")
+f("Qué debes ver: aparecen punto gitignore y requirements punto t x t, pero no la carpeta punto venv. Ahora sí: git commit, guion m, y un mensaje corto.","aparecen",golpe="opinion")
 f("Si nunca usaste Git, repasa el video ocho: ahí explicamos qué es un commit y para qué sirve.","repasa")
 # 10
 f("Séptimo paso: la prueba de la lista de compras.","prueba",capitulo="Séptimo paso: armar el entorno otra vez",golpe="contraste")

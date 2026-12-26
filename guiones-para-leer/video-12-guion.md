@@ -131,9 +131,9 @@ Primero, la barrera: crea el archivo punto gitignore, con dos renglones: punto v
 
 El entorno virtual no se sube: pesa mucho, y cada computadora crea el suyo. Y el archivo punto env es donde irán los secretos.
 
-Ahora: git init, guion b, main. Después, git add, un punto. Y git commit, guion m, y un mensaje corto.
+Ahora: git init, guion b, main. Después, git add, un punto. Y mira lo que hay con git status.
 
-Qué debes ver: git status ya no menciona la carpeta punto venv, solo los archivos que importan.
+Qué debes ver: aparecen punto gitignore y requirements punto t x t, pero no la carpeta punto venv. Ahora sí: git commit, guion m, y un mensaje corto.
 
 Si nunca usaste Git, repasa el video ocho: ahí explicamos qué es un commit y para qué sirve.
 
