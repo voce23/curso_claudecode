@@ -38,7 +38,8 @@ Curso **aparte** del de «Claude de cero a profesional» (`~/Documentos/PROYECTO
 
 ## Hecho
 - Carpeta, lista de 76 videos (`datos/lista-de-videos.md`), sitio local y icono.
-- **Video 1 «Qué es Claude Code (y qué no es)»: HECHO el 26-dic** (4:38, final 60 fps, guía `guias/01.md` con PDF/EPUB; proyecto `CODE ART/proyectos/2026-12-26-curso-code-01-…`). En el sitio: /video/01/. Falta su revisión por el creador (oír «Yango»). **Siguiente: video 2 «Planes, costos y límites».**
+- **Video 1 «Qué es Claude Code (y qué no es)»: HECHO el 26-dic** (4:38, final 60 fps, guía `guias/01.md` con PDF/EPUB; proyecto `CODE ART/proyectos/2026-12-26-curso-code-01-…`). En el sitio: /video/01/. Falta su revisión por el creador (oír «Yango»). 
+- **Video 2 «Planes, costos y límites»: HECHO el 26-dic** (4:13, final 60 fps, guía `guias/02.md`; /video/02/). **Siguiente: video 3 «Instalar todo en Debian».** El video 3 debe enseñar a comprobar la variable ANTHROPIC_API_KEY en un solo comando (promesa del video 2).
 
 ## Siguiente
 - **Video 1** «Qué es Claude Code (y qué no es)»: consultar libros + docs, escribir `idea.md` y guion, presentarlo al creador para su visto bueno.
