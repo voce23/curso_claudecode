@@ -1,0 +1,29 @@
+# Acuerdos con el creador (curso «Proyectos con Claude Code»)
+
+Resumen de todo lo acordado, al 26-dic-2026. Los detalles viven en `ESTADO.md`, `METODO-PRINCIPIANTE.md`, `datos/lista-de-videos.md` y el README del proyecto de la plataforma. **Aquí no hay contraseñas ni claves.**
+
+## El curso
+- Tres partes: **Parte 1** Primeros pasos (módulo 0, videos 1-8, hecho) · **Parte 2** «Creando una plataforma de cursos online con Django 6» (módulos 1-6, videos 9-61) · **Parte 3** Claude Code a fondo (módulos 7-11, videos 62-89). Los módulos se numeran seguidos (0 a 11) y los videos por orden de publicación.
+- Formato de cada video: el del **video 3** (principiante absoluto, analogías, «qué debes ver», «si algo sale mal», práctica y siguiente video); 8 minutos o más (si la voz queda corta, pantalla final de 12 s); **el guion lo aprueba el creador antes de la voz**.
+- **Regla de oro:** consultar todos los libros (L1 a L6) y la documentación oficial antes de cada guion; `idea.md` con su tabla de fuentes; comandos probados de verdad; creación propia.
+- Cada video lleva su `comandos/NN.txt`, su guía `guias/NN.md` (PDF y EPUB), miniaturas y textos para YouTube y Facebook.
+
+## La plataforma (Parte 2)
+- **Local primero, remoto al final:** se construye y prueba en la computadora del creador (módulos 1-4) y se publica en remoto en el módulo 5, con **un instalador** (script que prepara el servidor y publica/actualiza con un comando).
+- **Proyecto independiente:** `~/Documentos/PROYECTOS/plataforma-cursos-django/lms/` (repositorio de Git privado, entorno virtual, base de datos, pruebas y `.env` propios; los videos solo lo leen).
+- Dominio local: **cursosia.test**. Hosting remoto: **BanaHosting** (confirmar VPS con Debian y acceso root). Cobro: **QR y transferencia** por ahora. Videos de las lecciones: **YouTube público (gratis) y no listado (pago)**.
+- Seis videos «puente» de Claude Code dentro del proyecto (sesión, CLAUDE.md, modo Plan, verificar, deshacer con Git, cuando Claude se equivoca).
+
+## Tres entregables por video (Parte 2)
+1. **El código del LMS** de ese paso (commit y etiqueta `video-NN`). 2. **La prueba ejecutada de verdad antes de entregar** (`check`, migraciones, `pytest`, uso real; `pruebas.md`). 3. **El video**, hecho sobre ese código ya probado.
+- **Las prácticas las ejecuta Claude** (carpeta, entorno y base limpios) hasta que funcionen; el creador solo revisa. Solo se le pide lo que solo él puede dar: contraseña de `sudo`, un permiso, o una acción en su cuenta (GitHub, servidor, dominio, cobros).
+
+## Cierre de cada video terminado (siempre)
+1. **GitHub:** commit y push de (a) el proyecto del video en CODE ART, (b) el material del curso (`curso-claude-code-web`: lista, guías, guion, ESTADO), y (c) **el código del LMS con su etiqueta `video-NN`** en el repositorio privado de la plataforma.
+2. **Graphify:** `graphify update .` y `save-result` con lo aprendido, en CODE ART; y, para el LMS, su propio grafo dentro de `lms/` (independiente).
+3. **Memoria de Claude:** actualizar lo hecho, lo pendiente y lo que el creador acordó.
+4. Avisar al creador: el video, el enlace a la etiqueta del código con cómo ejecutarlo, y el informe de pruebas.
+
+## Contraseñas y claves
+- Las contraseñas que el creador da en el chat (por ejemplo, la de `sudo` o la propuesta para la base de datos local) **no se guardan en archivos, Git ni memoria**; se usan solo en el momento. La de la base de datos local va únicamente en el `.env` del LMS (que no se sube). Se le recomienda cambiarlas después.
+- Nunca se publica ni se envía nada en nombre del creador sin su permiso.
