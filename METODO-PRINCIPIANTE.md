@@ -23,7 +23,7 @@ El creador, tras ver el video 3 (v2): «excelente, me gusta, está muy bien expl
 - Miniaturas y textos de YouTube y Facebook (como en los videos 1 a 3).
 
 ## Cómo se trabaja
-1. Se consultan los 3 libros y la documentación oficial; los comandos se prueban de verdad en la máquina.
+1. Se consulta **toda la biblioteca** (los libros L1 a L6 y los que el creador siga enviando, según el tema) y la documentación oficial; los comandos se prueban de verdad en la máquina.
 2. Se escribe el guion y se deja **para leer** (`guion-lectura.md`, copia en `guiones-para-leer/`). **El creador lo aprueba** (puede pedir retoques pequeños, como «sistema operativo» en el video 3) antes de hacer la voz.
 3. La voz se hace **una sola vez**; si falta algo pequeño después (Windows/Mac), va como rótulo en pantalla y en el TXT/guía.
 4. Una idea por escena: rótulos grandes, teclas dibujadas para los atajos, terminal con el texto que se va escribiendo, palomitas para «vas bien».
