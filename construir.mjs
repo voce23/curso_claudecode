@@ -226,7 +226,7 @@ function construirEpub(v) {
 
 // ---------- todo ----------
 const mods = leerLista();
-fs.rmSync(path.join(SITIO, 'video'), { recursive: true, force: true });
+// no se borra sitio/video: las páginas se sobrescriben una por una, así el sitio nunca da 404 mientras se reconstruye
 fs.mkdirSync(path.join(SITIO, 'descargas'), { recursive: true });
 fs.mkdirSync(path.join(SITIO, 'videos'), { recursive: true });
 fs.mkdirSync(path.join(SITIO, 'fuente'), { recursive: true });
