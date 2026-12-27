@@ -183,7 +183,7 @@ python manage.py runserver
 # Prueba 1: en "Cursos" pulsa "Anadir curso". Escribe el titulo "Curso de ejemplo": la "direccion corta" se llena sola (curso-de-ejemplo).
 # Prueba 2: escribe un resumen. Deja el precio en 0 y NO marques "Publicado" (es un borrador).
 # Prueba 3: abajo, en "Modulos", escribe el titulo "Primer modulo" y orden 1. Pulsa "Guardar y continuar editando".
-# Prueba 4: en la fila del modulo pulsa "Cambiar". Se abre la ficha del modulo y abajo puedes agregar sus lecciones (titulo, orden, enlace del video, texto, minutos).
+# Prueba 4: en la fila del modulo pulsa "Modificar". Se abre la ficha del modulo y abajo puedes agregar sus lecciones (titulo, orden, enlace del video, texto, minutos).
 # Prueba 5: guarda una leccion. Vuelve a la lista de cursos: la columna "Publicado" muestra el icono rojo (borrador) y el filtro de la derecha separa publicados y borradores.
 # Control + C detiene el servidor.
 
@@ -327,7 +327,8 @@ python manage.py loaddata curso_demo
 python manage.py loaddata curso_demo
 # Cargalo OTRA VEZ. Deberias ver lo mismo (11 objetos): cada objeto tiene su "pk", asi que se reemplaza, no se duplica.
 python manage.py shell -c "from cursos.models import *; print(Curso.objects.count(), Modulo.objects.count(), Leccion.objects.count())"
-# Deberias ver: 3 4 7   (2 cursos de la fixture + tu "Curso de ejemplo" del panel; 3 modulos + el tuyo; 6 lecciones + la tuya)
+# Deberias ver: 2 3 6   (los 2 cursos, 3 modulos y 6 lecciones de la fixture).
+# OJO, y es normal: cada objeto de la fixture trae su numero ("pk"). Si ya existia un objeto con ese numero, la fixture lo REEMPLAZA. Tu "Curso de ejemplo" del panel tenia el numero 1 o 2, asi que ya no esta: lo reemplaza el curso de la fixture. Una fixture sirve para dejar una base de PRUEBA en un estado conocido; no la cargues sobre datos que quieras conservar.
 # Abre otra vez el panel (python manage.py runserver) y mira "Cursos": el curso de prueba esta publicado y el de pago es un borrador.
 
 ==================================================
@@ -522,6 +523,7 @@ git tag video-27
 # El panel no muestra "Cursos" -> falta 'cursos' en INSTALLED_APPS o el @admin.register en cursos/admin.py.
 # loaddata: No fixture named 'curso_demo' found -> el archivo debe estar en cursos/fixtures/curso_demo.json (carpeta "fixtures" dentro de cursos).
 # loaddata: null value in column "creado" violates not-null constraint -> en un fixture los campos automaticos (creado, actualizado) NO se llenan solos: hay que escribirlos en el JSON.
+# Mi "Curso de ejemplo" desaparecio despues de loaddata -> es lo esperado: la fixture reemplaza los objetos con el mismo numero (pk). Para conservar tus datos, no cargues la fixture sobre ellos.
 # IntegrityError: duplicate key ... slug -> ya existe un curso con esa direccion corta (la direccion corta no se repite).
 # Al guardar un modulo o una leccion: "Este campo es obligatorio" -> falta el titulo.
 # connection refused -> PostgreSQL apagado: sudo systemctl start postgresql
