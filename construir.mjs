@@ -53,7 +53,7 @@ function md(texto) {
       out.push(`<table><thead><tr>${fila(cab).map(c => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${cuerpo.map(r => `<tr>${fila(r).map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`); continue; }
     if (/^- /.test(l)) { const it = []; while (i < L.length && /^- /.test(L[i])) { it.push(L[i].slice(2)); i++; }
       out.push(`<ul>${it.map(x => x.startsWith('[ ] ') ? `<li class="caja">${inline(x.slice(4))}</li>` : `<li>${inline(x)}</li>`).join('')}</ul>`); continue; }
-    if (/^\d+\. /.test(l)) { const it = []; while (i < L.length && /^\d+\. /.test(L[i])) { it.push(L[i].replace(/^\d+\. /, '')); i++; } out.push(`<ol>${it.map(x => `<li>${inline(x)}</li>`).join('')}</ol>`); continue; }
+    if (/^\d+\. /.test(l)) { const ini = l.match(/^(\d+)\./)[1]; const it = []; while (i < L.length && /^\d+\. /.test(L[i])) { it.push(L[i].replace(/^\d+\. /, '')); i++; } out.push(`<ol start="${ini}">${it.map(x => `<li>${inline(x)}</li>`).join('')}</ol>`); continue; }
     const p = []; while (i < L.length && L[i].trim() && !/^(#{1,3} |> |\||- |\d+\. |```)/.test(L[i])) { p.push(L[i]); i++; }
     out.push(`<p>${inline(p.join(' '))}</p>`);
   }
