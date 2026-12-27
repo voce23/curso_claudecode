@@ -162,7 +162,13 @@ function paginaVideo(v, mods) {
   const ant = todos.find(x => x.n === v.n - 1), sig = todos.find(x => x.n === v.n + 1);
   const mod = mods.find(m => m.videos.includes(v));
   const enlace = (x, pre) => x ? `<a href="../${nn(x.n)}/">${pre} ${esc(x.titulo.replace(/\s*\(.*$/, ''))}</a>` : '<span></span>';
-  const guiaHtml = e.guia ? md(fs.readFileSync(path.join(AQUI, 'guias', `${n}.md`), 'utf8')) : `<h1>${esc(v.titulo)}</h1><p>La guía de esta clase llegará pronto.</p>`;
+  let guiaHtml = e.guia ? md(fs.readFileSync(path.join(AQUI, 'guias', `${n}.md`), 'utf8')) : `<h1>${esc(v.titulo)}</h1><p>La guía de esta clase llegará pronto.</p>`;
+  // las imágenes de la guía se copian a sitio/guias-img/ y la página las enlaza (sin esto salía el marcador «IMG:» y la imagen rota)
+  guiaHtml = guiaHtml.replace(/\u0001IMG:(.+?)\u0001/g, (_, r) => {
+    fs.mkdirSync(path.join(SITIO, 'guias-img'), { recursive: true });
+    fs.copyFileSync(rutaImg(r), path.join(SITIO, 'guias-img', path.basename(r)));
+    return `../../guias-img/${path.basename(r)}`;
+  });
   const reproductor = e.video
     ? `<div class="video"><video controls preload="metadata" poster="../../videos/${n}.jpg" src="../../videos/${n}.mp4"></video></div>`
     : `<div class="video"><div class="pronto"><div><strong>El video de esta clase llegará pronto.</strong><br>Mientras tanto, puedes leer la guía.</div></div></div>`;
