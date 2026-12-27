@@ -46,6 +46,7 @@ function md(texto) {
     let m;
     if (l.startsWith('```')) { const c = []; i++; while (i < L.length && !L[i].startsWith('```')) { c.push(L[i]); i++; } i++; out.push(`<pre><code>${esc(c.join('\n'))}</code></pre>`); continue; }
     if ((m = l.match(/^(#{1,3}) (.+)/))) { out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); i++; continue; }
+    if ((m = l.match(/^!\[(.*?)\]\((.+?)\)\s*$/))) { out.push(`<figure><img src="\u0001IMG:${m[2]}\u0001" alt="${esc(m[1])}"/><figcaption>${inline(m[1])}</figcaption></figure>`); i++; continue; }
     if (l.startsWith('> ')) { const b = []; while (i < L.length && L[i].startsWith('>')) { b.push(L[i].replace(/^>\s?/, '')); i++; } out.push(`<blockquote>${md(b.join('\n'))}</blockquote>`); continue; }
     if (l.startsWith('|')) { const t = []; while (i < L.length && L[i].startsWith('|')) { t.push(L[i]); i++; }
       const fila = x => x.split('|').slice(1, -1).map(c => c.trim());
@@ -54,7 +55,7 @@ function md(texto) {
     if (/^- /.test(l)) { const it = []; while (i < L.length && /^- /.test(L[i])) { it.push(L[i].slice(2)); i++; }
       out.push(`<ul>${it.map(x => x.startsWith('[ ] ') ? `<li class="caja">${inline(x.slice(4))}</li>` : `<li>${inline(x)}</li>`).join('')}</ul>`); continue; }
     if (/^\d+\. /.test(l)) { const ini = l.match(/^(\d+)\./)[1]; const it = []; while (i < L.length && /^\d+\. /.test(L[i])) { it.push(L[i].replace(/^\d+\. /, '')); i++; } out.push(`<ol start="${ini}">${it.map(x => `<li>${inline(x)}</li>`).join('')}</ol>`); continue; }
-    const p = []; while (i < L.length && L[i].trim() && !/^(#{1,3} |> |\||- |\d+\. |```)/.test(L[i])) { p.push(L[i]); i++; }
+    const p = []; while (i < L.length && L[i].trim() && !/^(#{1,3} |> |\||- |\d+\. |```|!\[)/.test(L[i])) { p.push(L[i]); i++; }
     out.push(`<p>${inline(p.join(' '))}</p>`);
   }
   return out.join('\n');
@@ -108,7 +109,8 @@ footer{margin:64px 0 32px;color:var(--suave);font-size:14px}
 .guia th,.guia td{border:1px solid var(--linea);padding:10px 12px;text-align:left;vertical-align:top}
 .guia th{background:var(--tarjeta)}
 .guia h3{font-size:20px;font-weight:800;margin:1.5em 0 .3em}
-.guia pre{background:#1f1b2d;color:#f4f1ea;padding:16px 18px;border-radius:12px;overflow-x:auto;font-size:15px;line-height:1.5;margin:1em 0}
+.guia figure{margin:1em 0;text-align:center}figure img{max-width:100%;border:1px solid #d8cfc2;border-radius:8px}figcaption{font-size:12.5px;color:#6b6478;margin-top:.3em}
+pre{background:#1f1b2d;color:#f4f1ea;padding:16px 18px;border-radius:12px;overflow-x:auto;font-size:15px;line-height:1.5;margin:1em 0}
 .guia code{font-family:ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace;background:var(--tarjeta);padding:1px 6px;border-radius:5px;font-size:.9em}
 .guia pre code{background:none;padding:0;font-size:inherit}
 .guia li.caja{list-style:none;margin-left:-1.2em}.guia li.caja::before{content:"☐ ";}
@@ -189,8 +191,11 @@ p,li{font-size:15px}blockquote{margin:1em 0;padding:.1em 1em;border-left:5px sol
 table{width:100%;border-collapse:collapse;margin:1em 0}th,td{border:1px solid #d8cfc2;padding:7px 9px;text-align:left;vertical-align:top;font-size:14px}th{background:#f6efe5}
 pre{background:#1f1b2d;color:#f4f1ea;padding:10px 14px;border-radius:8px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;word-break:break-word;margin:.8em 0}pre code{background:none;color:inherit;padding:0;font-size:inherit}code{font-family:'DejaVu Sans Mono',Menlo,Consolas,monospace;background:#f1ebe0;color:#9c2c12;padding:1px 5px;border-radius:4px;font-size:.88em}\nli.caja{list-style:none}li.caja::before{content:"☐ "}
 `;
+const MIME = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg' };
+const rutaImg = (r) => path.join(AQUI, 'guias', r);
 function construirPdf(v) {
-  const { cuerpo, titulo } = htmlGuia(v);
+  let { cuerpo, titulo } = htmlGuia(v);
+  cuerpo = cuerpo.replace(/\u0001IMG:(.+?)\u0001/g, (_, r) => `data:${MIME[path.extname(r)] || 'image/png'};base64,${fs.readFileSync(rutaImg(r)).toString('base64')}`);
   const tmp = path.join(AQUI, '.tmp'); fs.mkdirSync(tmp, { recursive: true });
   const f = path.join(tmp, `guia-${nn(v.n)}.html`);
   fs.writeFileSync(f, `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>${esc(titulo)}</title><style>${[['Medium', 500], ['Bold', 700], ['ExtraBold', 800]].map(([t, w]) => `@font-face{font-family:Figtree;font-weight:${w};src:url("file://${fuenteRuta(t)}")}`).join('')}@page{size:A4;margin:18mm 16mm}${CSS_LIBRO}</style></head><body>${cuerpo}<p style="margin-top:2em;color:#777;font-size:12px">Curso «${CURSO}». Guía para uso personal. No es un material oficial de Anthropic.</p></body></html>`);
@@ -198,7 +203,9 @@ function construirPdf(v) {
   execFileSync('google-chrome', ['--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer', `--print-to-pdf=${salida}`, `file://${f}`], { stdio: 'ignore' });
 }
 function construirEpub(v) {
-  const { cuerpo, titulo } = htmlGuia(v);
+  let { cuerpo, titulo } = htmlGuia(v);
+  const imagenes = [];
+  cuerpo = cuerpo.replace(/\u0001IMG:(.+?)\u0001/g, (_, r) => { if (!imagenes.includes(r)) imagenes.push(r); return `img/${path.basename(r)}`; });
   const id = `curso-claude-code-guia-${nn(v.n)}`;
   const tmp = path.join(AQUI, '.tmp', `epub-${nn(v.n)}`); fs.rmSync(tmp, { recursive: true, force: true });
   for (const d of ['META-INF', 'OEBPS']) fs.mkdirSync(path.join(tmp, d), { recursive: true });
@@ -206,10 +213,12 @@ function construirEpub(v) {
   w('mimetype', 'application/epub+zip');
   w('META-INF/container.xml', `<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>`);
   w('OEBPS/estilo.css', CSS_LIBRO.replace(/Figtree,/, ''));
+  if (imagenes.length) fs.mkdirSync(path.join(tmp, 'OEBPS', 'img'), { recursive: true });
+  for (const r of imagenes) fs.copyFileSync(rutaImg(r), path.join(tmp, 'OEBPS', 'img', path.basename(r)));
   const xhtml = (t, b) => `<?xml version="1.0" encoding="utf-8"?><!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="es" xml:lang="es"><head><meta charset="utf-8"/><title>${esc(t)}</title><link rel="stylesheet" type="text/css" href="estilo.css"/></head><body>${b}</body></html>`;
   w('OEBPS/guia.xhtml', xhtml(titulo, cuerpo.replace(/<(hr|br)>/g, '<$1/>')));
   w('OEBPS/nav.xhtml', xhtml('Contenido', `<nav epub:type="toc" id="toc"><h1>Contenido</h1><ol><li><a href="guia.xhtml">${esc(titulo)}</a></li></ol></nav>`));
-  w('OEBPS/content.opf', `<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">${id}</dc:identifier><dc:title>${esc(titulo)}</dc:title><dc:creator>Curso Claude en casa</dc:creator><dc:language>es</dc:language><meta property="dcterms:modified">${new Date().toISOString().replace(/\.\d+Z$/, 'Z')}</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="guia" href="guia.xhtml" media-type="application/xhtml+xml"/><item id="css" href="estilo.css" media-type="text/css"/></manifest><spine><itemref idref="guia"/></spine></package>`);
+  w('OEBPS/content.opf', `<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">${id}</dc:identifier><dc:title>${esc(titulo)}</dc:title><dc:creator>Curso Claude en casa</dc:creator><dc:language>es</dc:language><meta property="dcterms:modified">${new Date().toISOString().replace(/\.\d+Z$/, 'Z')}</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/><item id="guia" href="guia.xhtml" media-type="application/xhtml+xml"/><item id="css" href="estilo.css" media-type="text/css"/>${imagenes.map((r, k) => `<item id="img${k}" href="img/${path.basename(r)}" media-type="${MIME[path.extname(r)] || 'image/png'}"/>`).join('')}</manifest><spine><itemref idref="guia"/></spine></package>`);
   const salida = path.join(SITIO, 'descargas', `guia-${nn(v.n)}.epub`); fs.rmSync(salida, { force: true });
   execFileSync('zip', ['-X0q', salida, 'mimetype'], { cwd: tmp });
   execFileSync('zip', ['-Xrq9', salida, 'META-INF', 'OEBPS'], { cwd: tmp });

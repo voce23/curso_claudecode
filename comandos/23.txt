@@ -49,8 +49,9 @@ python manage.py runserver
 #
 #   admin.site.register(AjustesSitio)
 python manage.py runserver
-# Recarga http://127.0.0.1:8000/admin/ : ahora aparece "Paginas" con "Ajustes del sitios" (el panel le pone una "s" de mas; lo arreglamos en el paso 5).
-# Entra a esa lista: veras una fila con el nombre de tu sitio, y un boton "Anadir ajustes del sitio". Si lo usas y guardas, NO se crea otra fila (la tabla solo admite una) sino que se REEMPLAZA la que habia, con los valores por defecto. Por eso vamos a personalizar el panel.
+# Recarga http://127.0.0.1:8000/admin/ : ahora aparece "Paginas" (sin tilde, por ahora; lo arreglamos en el paso 5) con "Ajustes del sitio".
+# Entra a esa lista: veras una fila con el nombre de tu sitio (la que creaste en el video 22) y, arriba a la derecha, el boton "Añadir ajustes del sitio".
+# Si lo usas y guardas, NO se crea otra fila (la tabla solo admite una): se REEMPLAZA la que habia, con los valores por defecto. Por eso vamos a personalizar el panel.
 
 ==================================================
 4. CUARTO PASO: UN PANEL A LA MEDIDA
@@ -130,7 +131,7 @@ python manage.py runserver
 #    (la ultima parte puede decir "ajuste" o "ajustes" segun cuando se creo tu base: busca "Can change" y el nombre de los ajustes).
 #    Pasalo a la lista de la derecha (permisos elegidos) con el boton "Elegir permisos seleccionados" y pulsa GUARDAR.
 # 2) Usuaria: Cuentas y usuarios > Usuarios > Anadir usuario. Pon un nombre (por ejemplo editora) y una contrasena de practica; Guardar y continuar editando.
-#    En "Permisos": marca "Estado del equipo" (is staff: sin esto no puede entrar al panel), y en "Grupos" pasa Editores a la lista de elegidos. GUARDAR.
+#    En "Permisos": marca "Es staff" (sin esto no puede entrar al panel), y en "Grupos" pasa Editores a la lista de elegidos. GUARDAR.
 # 3) Abre una ventana privada del navegador (Control + Shift + N), entra a /admin/ como editora: solo ve "Páginas del sitio > Ajustes del sitio" y puede editarlos. No ve usuarios ni grupos.
 # 4) Prueba sacarla del grupo: vuelve a entrar como editora y veras "No cuenta con permiso para ver ni editar nada".
 
@@ -259,7 +260,7 @@ git tag video-23
 ==================================================
 10. SI ALGO SALE MAL
 ==================================================
-# Pantalla de acceso: "Por favor introduzca el nombre de usuario y la clave correctos para una cuenta de personal. Observe que ambos campos pueden ser sensibles a mayusculas." -> usuario o contrasena mal, o ese usuario no es del equipo (falta "Estado del equipo").
+# Pantalla de acceso: "Por favor introduzca el nombre de usuario y la clave correctos para una cuenta de personal. Observe que ambos campos pueden ser sensibles a mayusculas." -> usuario o contrasena mal, o ese usuario no es del equipo (falta la casilla "Es staff").
 # Olvidaste la contrasena -> python manage.py changepassword TU_USUARIO
 # El modelo no aparece en el panel -> falta registrarlo en admin.py (admin.site.register o @admin.register).
 # Error 403 (Forbidden) al abrir una ficha -> tu usuario no tiene ese permiso: se da desde un grupo.
