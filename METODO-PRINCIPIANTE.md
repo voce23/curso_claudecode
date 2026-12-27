@@ -23,7 +23,7 @@ El creador, tras ver el video 3 (v2): «excelente, me gusta, está muy bien expl
 ## Lo que se entrega con cada video
 - El video (con **golpes** repartidos: un dato o contraste cada 30 s como máximo, la regla de oro sigue).
 - **`comandos/NN.txt`:** un comando por línea, comentarios con `#`, texto sencillo, secciones por paso (botón «Comandos (TXT)» en el sitio).
-- **Guía `guias/NN.md`** (PDF y EPUB) con «Qué es cada cosa», pasos, errores, «Palabras nuevas», práctica y repaso con respuestas.
+- **Guía `guias/NN.md`** (PDF y EPUB), **escrita como tutorial para principiantes absolutos** (regla del creador, 27-dic-2026; modelo: `guias/20.md`): ideas previas en palabras sencillas, mapa de qué cambia, cada paso con «qué vamos a hacer y por qué → cómo se hace → qué significa cada parte → qué debes ver», «Cómo funciona por dentro», errores con su porqué, glosario ampliado, práctica y repaso con respuestas. Ver `ACUERDOS.md`.
 - Miniaturas y textos de YouTube y Facebook (como en los videos 1 a 3).
 
 ## Cómo se trabaja

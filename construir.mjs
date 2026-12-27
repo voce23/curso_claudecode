@@ -34,7 +34,9 @@ function leerLista() {
 
 // ---------- markdown pequeño ----------
 function inline(s) {
-  return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>');
+  const codigo = [];
+  const t = s.replace(/`([^`]+)`/g, (_, c) => { codigo.push(c); return `\u0000${codigo.length - 1}\u0000`; });
+  return esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/\u0000(\d+)\u0000/g, (_, n) => `<code>${esc(codigo[n])}</code>`);
 }
 function md(texto) {
   const L = texto.split('\n'); const out = []; let i = 0;
@@ -42,6 +44,7 @@ function md(texto) {
     const l = L[i];
     if (!l.trim()) { i++; continue; }
     let m;
+    if (l.startsWith('```')) { const c = []; i++; while (i < L.length && !L[i].startsWith('```')) { c.push(L[i]); i++; } i++; out.push(`<pre><code>${esc(c.join('\n'))}</code></pre>`); continue; }
     if ((m = l.match(/^(#{1,3}) (.+)/))) { out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); i++; continue; }
     if (l.startsWith('> ')) { const b = []; while (i < L.length && L[i].startsWith('>')) { b.push(L[i].replace(/^>\s?/, '')); i++; } out.push(`<blockquote>${md(b.join('\n'))}</blockquote>`); continue; }
     if (l.startsWith('|')) { const t = []; while (i < L.length && L[i].startsWith('|')) { t.push(L[i]); i++; }
@@ -51,7 +54,7 @@ function md(texto) {
     if (/^- /.test(l)) { const it = []; while (i < L.length && /^- /.test(L[i])) { it.push(L[i].slice(2)); i++; }
       out.push(`<ul>${it.map(x => x.startsWith('[ ] ') ? `<li class="caja">${inline(x.slice(4))}</li>` : `<li>${inline(x)}</li>`).join('')}</ul>`); continue; }
     if (/^\d+\. /.test(l)) { const it = []; while (i < L.length && /^\d+\. /.test(L[i])) { it.push(L[i].replace(/^\d+\. /, '')); i++; } out.push(`<ol>${it.map(x => `<li>${inline(x)}</li>`).join('')}</ol>`); continue; }
-    const p = []; while (i < L.length && L[i].trim() && !/^(#{1,3} |> |\||- |\d+\. )/.test(L[i])) { p.push(L[i]); i++; }
+    const p = []; while (i < L.length && L[i].trim() && !/^(#{1,3} |> |\||- |\d+\. |```)/.test(L[i])) { p.push(L[i]); i++; }
     out.push(`<p>${inline(p.join(' '))}</p>`);
   }
   return out.join('\n');
@@ -104,6 +107,10 @@ footer{margin:64px 0 32px;color:var(--suave);font-size:14px}
 .guia table{width:100%;border-collapse:collapse;margin:1em 0;font-size:16px}
 .guia th,.guia td{border:1px solid var(--linea);padding:10px 12px;text-align:left;vertical-align:top}
 .guia th{background:var(--tarjeta)}
+.guia h3{font-size:20px;font-weight:800;margin:1.5em 0 .3em}
+.guia pre{background:#1f1b2d;color:#f4f1ea;padding:16px 18px;border-radius:12px;overflow-x:auto;font-size:15px;line-height:1.5;margin:1em 0}
+.guia code{font-family:ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace;background:var(--tarjeta);padding:1px 6px;border-radius:5px;font-size:.9em}
+.guia pre code{background:none;padding:0;font-size:inherit}
 .guia li.caja{list-style:none;margin-left:-1.2em}.guia li.caja::before{content:"☐ ";}
 .nav{display:flex;justify-content:space-between;gap:12px;margin:40px 0}
 .nav a{padding:12px 16px;border:1px solid var(--linea);border-radius:12px;text-decoration:none;background:var(--tarjeta)}
@@ -177,10 +184,10 @@ function htmlGuia(v) {
 }
 const CSS_LIBRO = `
 body{font-family:Figtree,Georgia,serif;font-weight:500;line-height:1.6;color:#1f1b2d;margin:0}strong{font-weight:800}
-h1{font-size:30px;font-weight:800;line-height:1.15;margin:0 0 .4em;color:#c8381a}h2{font-size:21px;margin:1.6em 0 .3em;color:#1f1b2d;border-bottom:2px solid #ffd9cf;padding-bottom:.15em}
+h3{font-size:17px;margin:1.3em 0 .2em}h1{font-size:30px;font-weight:800;line-height:1.15;margin:0 0 .4em;color:#c8381a}h2{font-size:21px;margin:1.6em 0 .3em;color:#1f1b2d;border-bottom:2px solid #ffd9cf;padding-bottom:.15em}
 p,li{font-size:15px}blockquote{margin:1em 0;padding:.1em 1em;border-left:5px solid #ff5a36;background:#fff3ee}
 table{width:100%;border-collapse:collapse;margin:1em 0}th,td{border:1px solid #d8cfc2;padding:7px 9px;text-align:left;vertical-align:top;font-size:14px}th{background:#f6efe5}
-li.caja{list-style:none}li.caja::before{content:"☐ "}
+pre{background:#1f1b2d;color:#f4f1ea;padding:10px 14px;border-radius:8px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;word-break:break-word;margin:.8em 0}pre code{background:none;color:inherit;padding:0;font-size:inherit}code{font-family:'DejaVu Sans Mono',Menlo,Consolas,monospace;background:#f1ebe0;color:#9c2c12;padding:1px 5px;border-radius:4px;font-size:.88em}\nli.caja{list-style:none}li.caja::before{content:"☐ "}
 `;
 function construirPdf(v) {
   const { cuerpo, titulo } = htmlGuia(v);
