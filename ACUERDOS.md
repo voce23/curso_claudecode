@@ -6,6 +6,7 @@ Resumen de todo lo acordado, al 26-dic-2026. Los detalles viven en `ESTADO.md`, 
 - Tres partes: **Parte 1** Primeros pasos (módulo 0, videos 1-8, hecho) · **Parte 2** «Creando una plataforma de cursos online con Django 6» (módulos 1-6, videos 9-64) · **Parte 3** Claude Code a fondo (módulos 7-11, videos 65-92). Los módulos se numeran seguidos (0 a 11) y los videos por orden de publicación.
 - Formato de cada video: el del **video 3** (principiante absoluto, analogías, «qué debes ver», «si algo sale mal», práctica y siguiente video); 8 minutos o más (si la voz queda corta, pantalla final de 12 s); **el guion lo aprueba el creador antes de la voz**.
 - **Regla de oro:** consultar todos los libros (L1 a L6) y la documentación oficial antes de cada guion; `idea.md` con su tabla de fuentes; comandos probados de verdad; creación propia.
+- **Todas las reglas de oro reunidas: `REGLAS-DE-ORO.md`** (libros y documentación, entrega verificada, prohibido mentir, seguridad, golpes, formato viral, graphify, imágenes y miniaturas).
 - Cada video lleva su `comandos/NN.txt`, su guía `guias/NN.md` (PDF y EPUB), miniaturas y textos para YouTube y Facebook.
 
 ## La plataforma (Parte 2)

@@ -86,6 +86,7 @@ El creador aprobó el video 3 v2 y dijo: «este método vamos a usar en los sigu
 - Por tema: L5 (Django 6 By Example) es el libro principal del proyecto (tienda, pagos, e-learning, CMS, API, pruebas, despliegue); L6 es la guía por temas con ejercicios paso a paso (ideal para los videos de principiantes de Django). L1-L3 para Claude Code; L4 para JavaScript/frontend si hace falta.
 
 ## REGLA DE ORO del curso (26-dic-2026)
+> **Todas las reglas de oro, reunidas y al día (28-dic-2026): `REGLAS-DE-ORO.md`.** Incluye la de «se entrega solo lo verificado».
 «El uso de los libros y la página oficial de Claude Code es nuestra regla de oro.» Cada video: consultar toda la biblioteca (L1-L6 y los que lleguen, según el caso) y la documentación oficial (code.claude.com y lo oficial de cada herramienta); ideas y datos de ahí, video de creación propia; `idea.md` con su tabla «Fuentes»; comandos probados de verdad. Está en `AGENTS.md` de CODE ART y en `METODO-PRINCIPIANTE.md`.
 
 - **Video 4 «VS Code y la terminal a fondo»: HECHO el 26-dic** (10:18, final 60 fps; guion aprobado; guía `guias/04.md` + PDF/EPUB; `comandos/04.txt`; /video/04/). Falta: miniaturas/textos de YouTube y Facebook del 3 y del 4, y su revisión. **Siguiente: video 5 «Tu primera sesión con Claude Code»** (método + regla de oro: todos los libros y docs, idea.md con Fuentes, guion para leer aprobado antes de la voz).
