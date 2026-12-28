@@ -194,7 +194,7 @@ const CSS_LIBRO = `
 body{font-family:Figtree,Georgia,serif;font-weight:500;line-height:1.6;color:#1f1b2d;margin:0}strong{font-weight:800}
 h3{font-size:17px;margin:1.3em 0 .2em}h1{font-size:30px;font-weight:800;line-height:1.15;margin:0 0 .4em;color:#c8381a}h2{font-size:21px;margin:1.6em 0 .3em;color:#1f1b2d;border-bottom:2px solid #ffd9cf;padding-bottom:.15em}
 p,li{font-size:15px}blockquote{margin:1em 0;padding:.1em 1em;border-left:5px solid #ff5a36;background:#fff3ee}
-table{width:100%;border-collapse:collapse;margin:1em 0}th,td{border:1px solid #d8cfc2;padding:7px 9px;text-align:left;vertical-align:top;font-size:14px}th{background:#f6efe5}
+img{max-width:100%;height:auto}figure{margin:1em 0;text-align:center}figcaption{font-size:12px;color:#6b6478}table{width:100%;border-collapse:collapse;margin:1em 0}th,td{border:1px solid #d8cfc2;padding:7px 9px;text-align:left;vertical-align:top;font-size:14px}th{background:#f6efe5}
 pre{background:#1f1b2d;color:#f4f1ea;padding:10px 14px;border-radius:8px;font-size:12.5px;line-height:1.45;white-space:pre-wrap;word-break:break-word;margin:.8em 0}pre code{background:none;color:inherit;padding:0;font-size:inherit}code{font-family:'DejaVu Sans Mono',Menlo,Consolas,monospace;background:#f1ebe0;color:#9c2c12;padding:1px 5px;border-radius:4px;font-size:.88em}\nli.caja{list-style:none}li.caja::before{content:"☐ "}
 `;
 const MIME = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg' };
