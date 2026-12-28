@@ -5,6 +5,8 @@
 > **REGLA DE ORO DEL CURSO (26-dic-2026):** «el uso de los libros y la página oficial de Claude Code es nuestra regla de oro». Antes de cada guion se consultan **todos los libros de la biblioteca** (según el caso o la necesidad) **y la documentación oficial**; de todo salen ideas y el video es creación propia. `idea.md` lleva su tabla «Fuentes» (qué se usó de cada libro y de cada página oficial). Sin esa consulta no se escribe el guion.
 > **Todas las reglas de oro reunidas: `REGLAS-DE-ORO.md`.**
 
+> **Regla de oro del tutorial (28-dic-2026): en cada lección, cada cosa se explica con su concepto** (qué es, para qué sirve, una analogía y dónde encaja), antes de la instrucción. Detalle en `REGLAS-DE-ORO.md`, regla 2 bis.
+
 El creador, tras ver el video 3 (v2): «excelente, me gusta, está muy bien explicado por partes con palabras sencillas; este método vamos a usar en los siguientes videos». Es la regla de **todos los videos de la Parte 1 y la Parte 2**: quien llega no sabe qué es una terminal ni Claude Code. Lo importante es que se entienda; el tiempo es lo de menos (mínimo 8 minutos, puede llegar a 30; el video 3 dura 12:58).
 
 ## La receta (en este orden)
